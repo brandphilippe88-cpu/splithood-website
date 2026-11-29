@@ -983,9 +983,10 @@ window.SP_CONTENT = {
    "company": "Splithood is een dienst van Movli Academy B.V. · KvK 42063466 · Voltastraat 1, 3817 KL Amersfoort · hallo@splithood.com",
    "legalH": "Juridisch",
    "legal": [
-    "Gebruiksvoorwaarden volgen bij de start van de app."
+    "Misbruik melden: hallo@splithood.com"
    ],
-   "disc": "Deze website is geen aanbod van effecten en geen beleggingsadvies. Beleggen in een jong bedrijf brengt het risico mee dat je je inleg verliest."
+   "disc": "Deze website is geen aanbod van effecten en geen beleggingsadvies. Beleggen in een jong bedrijf brengt het risico mee dat je je inleg verliest.",
+   "terms": "Gebruiksvoorwaarden"
   }
  },
  "en": {
@@ -1971,9 +1972,10 @@ window.SP_CONTENT = {
    "company": "Splithood is a service of Movli Academy B.V. · Chamber of Commerce 42063466 · Voltastraat 1, 3817 KL Amersfoort, the Netherlands · hallo@splithood.com",
    "legalH": "Legal",
    "legal": [
-    "Terms of use will follow when the app launches."
+    "Report abuse: hallo@splithood.com"
    ],
-   "disc": "This website is not an offer of securities and not investment advice. Investing in a young company carries the risk of losing what you put in."
+   "disc": "This website is not an offer of securities and not investment advice. Investing in a young company carries the risk of losing what you put in.",
+   "terms": "Terms of use"
   }
  },
  "de": {
@@ -2959,9 +2961,10 @@ window.SP_CONTENT = {
    "company": "Splithood ist ein Dienst der Movli Academy B.V. · Handelsregister (KvK) 42063466 · Voltastraat 1, 3817 KL Amersfoort, Niederlande · hallo@splithood.com",
    "legalH": "Rechtliches",
    "legal": [
-    "Nutzungsbedingungen folgen zum Start der App."
+    "Missbrauch melden: hallo@splithood.com"
    ],
-   "disc": "Diese Website ist kein Angebot von Wertpapieren und keine Anlageberatung. Eine Investition in ein junges Unternehmen birgt das Risiko, den Einsatz zu verlieren."
+   "disc": "Diese Website ist kein Angebot von Wertpapieren und keine Anlageberatung. Eine Investition in ein junges Unternehmen birgt das Risiko, den Einsatz zu verlieren.",
+   "terms": "Nutzungsbedingungen"
   }
  }
 };
