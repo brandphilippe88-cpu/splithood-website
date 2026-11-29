@@ -30,7 +30,7 @@ window.SP_CONTENT = {
    ],
    "qtip": "Welke training past vandaag bij mij?",
    "spar": "Waar wil je over sparren? Bijvoorbeeld je opbouw naar een wedstrijd, hoe je herstelt of je materiaal.",
-   "route": "Routes bouw ik in de app. Daar zoek ik de best passende rondes uit je eigen logboek en uit de routes van leden in je stad, en je zet ze als GPX op je horloge of fietscomputer.",
+   "route": "Routes bouw ik in de app. Tik daar op een training uit je schema en je krijgt rondes op de goede afstand, met je blokken op stukken zonder stoplicht of rotonde. Je zet ze als GPX op je horloge of fietscomputer.",
    "off": "Vrije vragen beantwoord ik hier zodra het taalmodel is aangesloten. Een schema bouwen kan nu al, met de knop hieronder.",
    "err": "De coach is nu even niet bereikbaar. Probeer het straks opnieuw.",
    "limit": "Dit was het maximum aantal vragen voor dit proefgesprek. In de app kun je verder.",
@@ -168,6 +168,37 @@ window.SP_CONTENT = {
     "eyebrow": "Wat je krijgt",
     "h2": "Eén app voor je training, je stad en je aandeel",
     "lead": "Logboek, ranglijsten, heatmap, groepsritten, clubs, forum, routes en een trainingsschema. Je zet zelf uit wat je niet gebruikt."
+   },
+   "uniq": {
+    "eyebrow": "Alleen in Splithood",
+    "h2": "Wat je nog nergens anders zag",
+    "lead": "Andere apps kijken vooral naar hardlopen en fietsen. Splithood rekent met je hele week: je schema, je route en elke sport die je doet.",
+    "items": [
+     [
+      "Een route die je training kent",
+      "Tik op een training uit je schema en de app bouwt de route. Je blokken vallen op stukken zonder stoplicht, rotonde of oversteek, zodat je niet midden in een interval stilstaat. Onderweg telt de app de blokken af."
+     ],
+     [
+      "Altijd de goede afstand",
+      "Elke route blijft binnen 10% van wat je training op jouw tempo vraagt. Je krijgt echte rondes zonder stukjes heen en terug, en altijd ook een route heen en terug."
+     ],
+     [
+      "Een schema dat je andere sporten kent",
+      "Geef op wanneer je tennist, voetbalt of zwemt en wanneer je wedstrijd is. Op je wedstrijddag staat er niets, de dag ervoor alleen losmaken, en zware kracht nooit vlak ervoor."
+     ],
+     [
+      "Een schema naast je sport",
+      "Voor tennis, padel, voetbal, hockey of elke andere sport: kracht, intervallen en sprints die bij die sport passen, op basis van meta-analyses, met de bronnen erbij."
+     ],
+     [
+      "Het veld is je segment",
+      "Op elk voetbalveld, tennispark en atletiekbaan ontstaan vanzelf titels: Snelste, Motor en Huisbaas. Alles komt uit je horloge, je vult niets zelf in."
+     ],
+     [
+      "Kracht telt echt mee",
+      "De Splitscore geeft elke training punten, met hart en kracht apart. In de gym titels per sportschool en een ranglijst per gewichtsklasse. Een HYROX herkent de app uit je horloge."
+     ]
+    ]
    }
   },
   "feat": {
@@ -187,7 +218,7 @@ window.SP_CONTENT = {
        "p": "Koppel één keer en je trainingen, hartslag, slaap, HRV en rusthartslag komen vanzelf binnen, ook wat je Garmin, Oura of Whoop daar neerzet. Het afgelopen jaar wordt meteen opgehaald.",
        "b": [
         "iPhone-app in TestFlight, Android-app in test",
-        "Rechtstreekse koppelingen met Garmin, Oura en Whoop volgen"
+        "Whoop is rechtstreeks te koppelen (in test); Garmin, Oura en Polar volgen"
        ],
        "s": "Koppel één keer; je trainingen, hartslag en slaap komen vanzelf."
       },
@@ -264,17 +295,6 @@ window.SP_CONTENT = {
        "s": "Je hartslagzones, je vorm over weken en je snelste tijden."
       },
       {
-       "t": "Tennis, padel en voetbal",
-       "live": 1,
-       "p": "Bij racket- en teamsporten haalt de app uit de gps van je horloge wat profsystemen ook laten zien: afstand per snelheid, sprints, topsnelheid, versnellingen en een heatmap van waar je was. Vul de uitslag in en zie je seizoen.",
-       "b": [
-        "Voetbal: hoge snelheid vanaf 19,8 km/u, sprints vanaf 25,2 km/u, eerste tegen tweede helft",
-        "Tennis en padel: spel tegen rust, geschat aantal rally’s en hoe snel je hartslag tussen de punten zakt",
-        "Aces, winners en fouten of je goals en assists vul je zelf in; horloges slaan slagen niet op"
-       ],
-       "s": "Sprints, rally’s, heatmap en je uitslag per wedstrijd."
-      },
-      {
        "t": "Vandaag",
        "live": 1,
        "p": "Je week in één oogopslag: totale trainingstijd, een balk per dag en een vergelijking met je gemiddelde van de afgelopen vier weken.",
@@ -332,6 +352,88 @@ window.SP_CONTENT = {
      ]
     },
     {
+     "h": "Elke sport telt",
+     "w": "Niet alleen hardlopen en fietsen: kracht, teamsport, racketsport en de gym krijgen hun eigen schema’s, titels en ranglijsten.",
+     "items": [
+      {
+       "t": "Tennis, padel en voetbal",
+       "live": 1,
+       "p": "Bij racket- en teamsporten haalt de app uit de gps van je horloge wat profsystemen ook laten zien: afstand per snelheid, sprints, topsnelheid, versnellingen en een heatmap van waar je was. Vul de uitslag in en zie je seizoen.",
+       "b": [
+        "Voetbal: hoge snelheid vanaf 19,8 km/u, sprints vanaf 25,2 km/u, eerste tegen tweede helft",
+        "Tennis en padel: spel tegen rust, geschat aantal rally’s en hoe snel je hartslag tussen de punten zakt",
+        "Aces, winners en fouten of je goals en assists vul je zelf in; horloges slaan slagen niet op"
+       ],
+       "s": "Sprints, rally’s, heatmap en je uitslag per wedstrijd."
+      },
+      {
+       "t": "Schema naast je sport",
+       "live": 1,
+       "p": "Voor wie tennist, padelt, voetbalt, hockeyt of een andere sport doet: een mix van kracht, intervallen, rustige duur en sprints, gericht op wat je wilt verbeteren.",
+       "b": [
+        "Kies kracht, uithoudingsvermogen, snelheid of duur",
+        "Intervallen en sprints in de vorm van je sport: kort en wendbaar bij racket- en teamsport",
+        "Op je wedstrijddag niets, de dag ervoor alleen losmaken",
+        "Gebaseerd op meta-analyses; bij elk schema staan de bronnen"
+       ],
+       "s": "Kracht, intervallen en sprints die bij je sport passen."
+      },
+      {
+       "t": "Plekken",
+       "live": 1,
+       "p": "Voor veld- en baansporters is de plek zelf het segment. Waar leden met gps voetballen, tennissen of op de baan staan, ontstaat vanzelf een plek met drie titels.",
+       "b": [
+        "Snelste: de hoogste topsnelheid",
+        "Motor: de meeste meters in één keer",
+        "Huisbaas: het vaakst geweest in 90 dagen",
+        "Nooit binnen je privacyzone en niet voor leden onder de 18"
+       ],
+       "s": "Het voetbalveld of tennispark als segment."
+      },
+      {
+       "t": "De klok rond",
+       "live": 1,
+       "p": "Een week heeft 168 uur. Elk uur waarin je minstens een kwartier sportte kleurt een tegel, welke sport ook en ook zonder gps. De ranglijst gaat op het aantal tegels.",
+       "b": [
+        "De nachturen tellen niet voor de ranglijst",
+        "De app wijst lege tegels aan die aansluiten op je blok"
+       ],
+       "s": "Kleur de uren van je week, met elke sport."
+      },
+      {
+       "t": "Splitscore",
+       "live": 1,
+       "p": "Eén score voor elke training en elke sport, op basis van intensiteit. Hart en kracht staan apart, zodat een zware gymsessie net zo goed telt als een lange duurloop.",
+       "b": [
+        "Hartdeel uit de tijd in je hartslagzones",
+        "Krachtdeel uit je gelogde sets, zwaarder naarmate je dichter bij je maximum zit",
+        "Ranglijst over vier weken, alleen met wat gemeten of live gelogd is"
+       ],
+       "s": "Punten voor elke sport, met hart en kracht apart."
+      },
+      {
+       "t": "Kracht in de sportschool",
+       "live": 1,
+       "p": "Log je sets in de app en je sportschool wordt een plek met titels: Huisbaas, Werkpaard en Zwaarste lift. Er is ook een landelijke ranglijst per geslacht en gewichtsklasse.",
+       "b": [
+        "Benchmarks voor squat, deadlift, bankdrukken en shoulder press, ook per kilo lichaamsgewicht",
+        "Alleen sets die live in de app gelogd zijn tellen mee"
+       ],
+       "s": "Titels per sportschool en een ranglijst per gewichtsklasse."
+      },
+      {
+       "t": "HYROX en GYMRACE",
+       "live": 1,
+       "p": "De app herkent een HYROX of GYMRACE uit de rondes of de pasfrequentie in je horlogebestand en zet runs en stations apart. Je vult niets in.",
+       "b": [
+        "Lijkt een training op een HYROX, dan zet je hem met één tik om",
+        "Je racetijden staan in je benchmarks"
+       ],
+       "s": "Runs en stations uit je horloge, zonder invullen."
+      }
+     ]
+    },
+    {
      "h": "Samen sporten",
      "w": "Waardering, vrienden en clubs maken dat je blijft komen.",
      "items": [
@@ -371,13 +473,13 @@ window.SP_CONTENT = {
       {
        "t": "Clubs",
        "live": 1,
-       "p": "Start een club voor je loopgroep of wielervereniging. Leden zien de clubactiviteiten en elkaars kilometers.",
+       "p": "Start een club voor je loopgroep of wielervereniging. Trainers zetten trainingen in de clubagenda, met tempogroepen, een maximum en als ze willen een route met blokken.",
        "b": [
-        "Clubactiviteiten staan onder de naam van de club",
-        "Lid worden en verlaten met één tik",
-        "De oprichter beheert de club"
+        "Leden melden zich per keer aan: ik kom, misschien of kan niet",
+        "Na afloop ziet de trainer vanzelf wie er was, uit de gedeelde activiteiten",
+        "Afzeggen of verplaatsen met een reden, en een wachtlijst die vanzelf doorschuift"
        ],
-       "s": "Je loopgroep of wielervereniging in de app."
+       "s": "Clubtrainingen met tempogroepen, route en aanmelden."
       },
       {
        "t": "Meldingen, berichten en foto’s",
@@ -408,6 +510,20 @@ window.SP_CONTENT = {
      "w": "Nieuwe rondes vinden en jezelf verbeteren op vaste stukken.",
      "items": [
       {
+       "t": "Route op je trainingsschema",
+       "live": 1,
+       "p": "Tik op een training uit je schema en de app bouwt de routes. Sport, afstand en blokken komen uit je schema en je eigen tempo; je hoeft niets in te stellen. De blokken komen op stukken zonder stoplicht, rotonde, oversteek of spoorwegovergang, zodat je niet midden in een interval stilstaat.",
+       "b": [
+        "Elke route blijft binnen 10% van de afstand die je training op jouw tempo vraagt",
+        "Twee echte rondes zonder stukjes heen en terug, en altijd een route heen en terug",
+        "Tijdens het opnemen telt de app je blokken af, met een seintje bij begin en eind",
+        "Na afloop per blok je tijd, afstand en tempo",
+        "Ook voor clubs: een trainer zet een route met blokken bij de clubtraining",
+        "Stoplichten en oversteken komen uit OpenStreetMap; of een licht op groen staat, weet niemand"
+       ],
+       "s": "Je blokken vallen op stukken zonder stoplicht of rotonde."
+      },
+      {
        "t": "Routes vanaf je adres",
        "live": 1,
        "p": "Kies je sport en afstand: de app maakt rondes vanaf je adres of een punt dat je kiest, langs de paden waar leden het meest sporten. Met foto’s die leden met een openbaar profiel onderweg maakten.",
@@ -434,6 +550,7 @@ window.SP_CONTENT = {
        "live": 1,
        "p": "Maak van elk stuk van je route een segment. Iedereen die daar langskomt en ranglijsten aan heeft staan, telt automatisch mee.",
        "b": [
+        "139 vaste segmenten in Nederland, van de Amerongse Berg tot de Ronde Hoep",
         "Ranglijst voor je eigen stad of voor iedereen",
         "Je ziet hoeveel seconden je van de snelste tijd af zit",
         "Je beste tijd wordt herkend in al je activiteiten"
@@ -450,6 +567,16 @@ window.SP_CONTENT = {
         "Wie niet bijdraagt, ziet de gezamenlijke kaart niet"
        ],
        "s": "Waar jij en je stad het meest sporten."
+      },
+      {
+       "t": "Weer op je route",
+       "live": 1,
+       "p": "Kies je vertrektijd en zie waar je onderweg regen kunt verwachten, waar je tegenwind hebt en of de lage zon in je gezicht staat. Met kledingadvies voor het koudste moment van je rit of loop.",
+       "b": [
+        "Regent het, dan zoekt de app een droger vertrekmoment",
+        "Kledingadvies per sport, bij te stellen of uit te zetten"
+       ],
+       "s": "Regen, wind en zon onderweg, en wat je aantrekt."
       }
      ]
     },
@@ -471,13 +598,14 @@ window.SP_CONTENT = {
       {
        "t": "Trainingsschema",
        "live": 1,
-       "p": "Een opbouw naar je doel in trainingstijd, niet in kilometers. Het schema vertrekt van wat je nu per week doet en geeft bij elke sessie een invulling. Het volgt vaste regels en is nog niet door een trainer getoetst.",
+       "p": "Een schema in drie stappen: je sport en doel, wat je wilt verbeteren, en je tijd en materiaal. In trainingstijd, niet in kilometers, en het vertrekt van wat je nu doet. Het volgt vaste regels en is nog niet door een trainer getoetst.",
        "b": [
-        "Van 5 km tot marathon, toertochten van 100 en 160 km, of conditie opbouwen zonder wedstrijd",
-        "Elke sessie met duur en invulling, bijvoorbeeld 6 × 3 minuten hard",
-        "Ongeveer 8% erbij per week, elke vierde week herstel, afbouw voor de wedstrijd"
+        "Van je eerste 5 km tot marathon en fietstochten tot 200 km, een wedstrijd uit de lijst of je eigen doel",
+        "Je andere sporten op vaste dagen: niets op je wedstrijddag, de dag ervoor alleen losmaken",
+        "Dagen en het aantal trainingen wijzigen zonder opnieuw te beginnen",
+        "Bij elke loop- of fietstraining de knop Route, bij kracht de gymsessie"
        ],
-       "s": "Een opbouw naar je doel vanaf wat je nu doet."
+       "s": "Een opbouw naar je doel, rond je andere sporten."
       },
       {
        "t": "Krachttraining per set",
@@ -589,11 +717,11 @@ window.SP_CONTENT = {
       {
        "t": "Rechtstreekse koppeling met je horloge",
        "live": 0,
-       "p": "Via Apple Health en Health Connect komen Garmin, Oura en Whoop nu al binnen. Rechtstreekse koppelingen met Garmin, Oura, Whoop, Wahoo, COROS en Polar volgen; leden stemmen over de volgorde.",
+       "p": "Whoop is rechtstreeks gekoppeld en wordt getest: trainingen, herstel, HRV en slaap komen vanzelf binnen. Garmin, Oura en Polar volgen. Tot die tijd werkt elk merk via Apple Health, Health Connect of bestanden.",
        "b": [
-        "Tot die tijd werkt elk merk via bestanden of je telefoon"
+        "Met Garmin straks ook je trainingen uit het schema en je routes naar je horloge"
        ],
-       "s": "Garmin, Oura en Whoop rechtstreeks gekoppeld."
+       "s": "Whoop gekoppeld; Garmin, Oura en Polar volgen."
       }
      ]
     }
@@ -793,7 +921,7 @@ window.SP_CONTENT = {
     ],
     [
      "Werkt het met mijn horloge?",
-     "In de testversie importeer je bestanden van elk merk. De telefoon-app synchroniseert via Apple Health en Health Connect. Rechtstreekse koppelingen met horlogemerken volgen daarna."
+     "Ja. De telefoon-app haalt je trainingen, hartslag en slaap op via Apple Health en Health Connect, Whoop koppel je rechtstreeks, en bestanden van elk merk kun je uploaden. Een rechtstreekse koppeling met Garmin volgt."
     ],
     [
      "Kan ik mijn Strava-historie meenemen?",
@@ -809,7 +937,7 @@ window.SP_CONTENT = {
     ],
     [
      "Wie zit erachter?",
-     "Splithood is opgezet door Philippe Brand uit Amersfoort. Hij was tennisprof en sport nog altijd veel: naast tennis loopt hij hard, mountainbiket en racefietst hij, en traint hij in de gym. Daarvoor had hij een handvol apps nodig die niet met elkaar praten. Hij zocht één plek waar alles samenkomt, en toen die er niet was, begon hij Splithood. De vennootschap achter Splithood wordt nu opgericht; de bedrijfsgegevens komen hier zodra die er zijn."
+     "Splithood is opgezet door Philippe Brand uit Amersfoort. Hij was tennisprof en sport nog altijd veel: naast tennis loopt hij hard, mountainbiket en racefietst hij, en traint hij in de gym. Daarvoor had hij een handvol apps nodig die niet met elkaar praten. Hij zocht één plek waar alles samenkomt, en toen die er niet was, begon hij Splithood. Splithood is een dienst van Movli Academy B.V. (KvK 42063466) in Amersfoort, het bedrijf van Philippe."
     ]
    ]
   },
@@ -852,10 +980,10 @@ window.SP_CONTENT = {
   },
   "foot": {
    "tag": "De sportapp die van de sporters is.",
-   "company": "Amersfoort · hallo@splithood.com",
+   "company": "Splithood is een dienst van Movli Academy B.V. · KvK 42063466 · Voltastraat 1, 3817 KL Amersfoort · hallo@splithood.com",
    "legalH": "Juridisch",
    "legal": [
-    "Privacyverklaring en voorwaarden volgen bij de start van de app."
+    "Gebruiksvoorwaarden volgen bij de start van de app."
    ],
    "disc": "Deze website is geen aanbod van effecten en geen beleggingsadvies. Beleggen in een jong bedrijf brengt het risico mee dat je je inleg verliest."
   }
@@ -890,7 +1018,7 @@ window.SP_CONTENT = {
    ],
    "qtip": "Which workout suits me today?",
    "spar": "What would you like to spar about? For example your build-up to a race, how you recover, or your gear.",
-   "route": "I build routes in the app. There I pick the best matching loops from your own log and from the routes of members in your city, and you load them onto your watch or bike computer as GPX.",
+   "route": "I build routes in the app. Tap a workout from your plan there and you get loops at the right distance, with your intervals on stretches without traffic lights or roundabouts. You load them onto your watch or bike computer as GPX.",
    "off": "I answer free-form questions here as soon as the language model is connected. Building a plan already works, with the button below.",
    "err": "The coach cannot be reached right now. Please try again later.",
    "limit": "That was the maximum number of questions for this trial chat. You can continue in the app.",
@@ -1028,6 +1156,37 @@ window.SP_CONTENT = {
     "eyebrow": "What you get",
     "h2": "One app for your training, your city and your share",
     "lead": "Training log, leaderboards, heatmap, group rides, clubs, forum, routes and a training plan. Switch off whatever you do not use."
+   },
+   "uniq": {
+    "eyebrow": "Only in Splithood",
+    "h2": "Things you have not seen anywhere else",
+    "lead": "Other apps mostly look at running and cycling. Splithood works with your whole week: your plan, your route and every sport you do.",
+    "items": [
+     [
+      "A route that knows your workout",
+      "Tap a workout from your plan and the app builds the route. Your intervals land on stretches without traffic lights, roundabouts or crossings, so you do not have to stop halfway through a rep. On the way, the app counts down your intervals."
+     ],
+     [
+      "Always the right distance",
+      "Every route stays within 10% of what your workout asks at your pace. You get real loops without little out-and-back bits, and always an out-and-back route as well."
+     ],
+     [
+      "A plan that knows your other sports",
+      "Tell the app when you play tennis, football or swim, and when your match is. Nothing is planned on match day, the day before is an easy shake-out, and heavy strength work never comes right before it."
+     ],
+     [
+      "A plan alongside your sport",
+      "For tennis, padel, football, hockey or any other sport: strength, intervals and sprints that suit that sport, based on meta-analyses, with the sources shown."
+     ],
+     [
+      "The pitch is your segment",
+      "Every football pitch, tennis club and running track gets its own titles: Fastest, Engine and Local. It all comes from your watch; you enter nothing yourself."
+     ],
+     [
+      "Strength really counts",
+      "The Splitscore gives every workout points, with heart and strength shown separately. In the gym: titles per gym and a leaderboard per weight class. The app recognises a HYROX from your watch."
+     ]
+    ]
    }
   },
   "feat": {
@@ -1047,7 +1206,7 @@ window.SP_CONTENT = {
        "p": "Connect once and your workouts, heart rate, sleep, HRV and resting heart rate come in automatically, including what your Garmin, Oura or Whoop writes there. The past year is fetched right away.",
        "b": [
         "iPhone app in TestFlight, Android app in testing",
-        "Direct links with Garmin, Oura and Whoop will follow"
+        "Whoop can be linked directly (in test); Garmin, Oura and Polar will follow"
        ],
        "s": "Connect once; your workouts, heart rate and sleep arrive by themselves."
       },
@@ -1124,17 +1283,6 @@ window.SP_CONTENT = {
        "s": "Your heart rate zones, your form over weeks and your fastest times."
       },
       {
-       "t": "Tennis, padel and football",
-       "live": 1,
-       "p": "For racket and team sports the app takes from your watch’s GPS what pro systems show too: distance per speed, sprints, top speed, accelerations and a heatmap of where you were. Add the score and see your season.",
-       "b": [
-        "Football: high speed from 19.8 km/h, sprints from 25.2 km/h, first versus second half",
-        "Tennis and padel: play versus rest, estimated rallies and how fast your heart rate drops between points",
-        "Aces, winners and errors or your goals and assists you add yourself; watches do not store strokes"
-       ],
-       "s": "Sprints, rallies, heatmap and your score for each match."
-      },
-      {
        "t": "Today",
        "live": 1,
        "p": "Your week at a glance: total training time, a bar per day and a comparison with your average over the past four weeks.",
@@ -1192,6 +1340,88 @@ window.SP_CONTENT = {
      ]
     },
     {
+     "h": "Every sport counts",
+     "w": "Not just running and cycling: strength, team sports, racket sports and the gym get their own plans, titles and leaderboards.",
+     "items": [
+      {
+       "t": "Tennis, padel and football",
+       "live": 1,
+       "p": "For racket and team sports the app takes from your watch’s GPS what pro systems show too: distance per speed, sprints, top speed, accelerations and a heatmap of where you were. Add the score and see your season.",
+       "b": [
+        "Football: high speed from 19.8 km/h, sprints from 25.2 km/h, first versus second half",
+        "Tennis and padel: play versus rest, estimated rallies and how fast your heart rate drops between points",
+        "Aces, winners and errors or your goals and assists you add yourself; watches do not store strokes"
+       ],
+       "s": "Sprints, rallies, heatmap and your score for each match."
+      },
+      {
+       "t": "A plan alongside your sport",
+       "live": 1,
+       "p": "For people who play tennis, padel, football, hockey or another sport: a mix of strength, intervals, easy endurance and sprints, aimed at what you want to improve.",
+       "b": [
+        "Choose strength, endurance, speed or stamina",
+        "Intervals and sprints shaped like your sport: short and agile for racket and team sports",
+        "Nothing on match day, only a shake-out the day before",
+        "Based on meta-analyses; every plan shows its sources"
+       ],
+       "s": "Strength, intervals and sprints that suit your sport."
+      },
+      {
+       "t": "Places",
+       "live": 1,
+       "p": "For field and track athletes, the place itself is the segment. Wherever members play football or tennis or train on the track with GPS, a place appears with three titles.",
+       "b": [
+        "Fastest: the highest top speed",
+        "Engine: the most metres in one session",
+        "Local: there most often in 90 days",
+        "Never inside your privacy zone and not for members under 18"
+       ],
+       "s": "The football pitch or tennis club as a segment."
+      },
+      {
+       "t": "Around the clock",
+       "live": 1,
+       "p": "A week has 168 hours. Every hour in which you trained for at least fifteen minutes colours a tile, whatever the sport and with or without GPS. The leaderboard counts tiles.",
+       "b": [
+        "Night hours do not count for the leaderboard",
+        "The app points out empty tiles next to your block"
+       ],
+       "s": "Colour the hours of your week, with any sport."
+      },
+      {
+       "t": "Splitscore",
+       "live": 1,
+       "p": "One score for every workout and every sport, based on intensity. Heart and strength are shown separately, so a hard gym session counts just as well as a long endurance run.",
+       "b": [
+        "Heart part from the time in your heart rate zones",
+        "Strength part from your logged sets, heavier the closer you are to your maximum",
+        "Leaderboard over four weeks, only with what was measured or logged live"
+       ],
+       "s": "Points for every sport, with heart and strength apart."
+      },
+      {
+       "t": "Strength in the gym",
+       "live": 1,
+       "p": "Log your sets in the app and your gym becomes a place with titles: Local, Workhorse and Heaviest lift. There is also a national leaderboard by sex and weight class.",
+       "b": [
+        "Benchmarks for squat, deadlift, bench press and shoulder press, also per kilo of body weight",
+        "Only sets logged live in the app count"
+       ],
+       "s": "Titles per gym and a leaderboard per weight class."
+      },
+      {
+       "t": "HYROX and GYMRACE",
+       "live": 1,
+       "p": "The app recognises a HYROX or GYMRACE from the laps or the cadence in your watch file and splits runs and stations. You fill in nothing.",
+       "b": [
+        "If a workout looks like a HYROX, you switch it with one tap",
+        "Your race times appear in your benchmarks"
+       ],
+       "s": "Runs and stations from your watch, without typing."
+      }
+     ]
+    },
+    {
      "h": "Training together",
      "w": "Kudos, friends and clubs are what bring you back.",
      "items": [
@@ -1231,13 +1461,13 @@ window.SP_CONTENT = {
       {
        "t": "Clubs",
        "live": 1,
-       "p": "Start a club for your running group or cycling club. Members see club activities and each other’s kilometres.",
+       "p": "Start a club for your running group or cycling club. Coaches put sessions in the club calendar, with pace groups, a maximum and, if they like, a route with intervals.",
        "b": [
-        "Club activities appear under the club’s name",
-        "Join and leave with one tap",
-        "The founder manages the club"
+        "Members reply per session: coming, maybe or can’t make it",
+        "Afterwards the coach sees who was there, from the shared activities",
+        "Cancel or move with a reason, and a waiting list that moves up by itself"
        ],
-       "s": "Your running group or cycling club in the app."
+       "s": "Club sessions with pace groups, route and sign-up."
       },
       {
        "t": "Notifications, messages and photos",
@@ -1268,6 +1498,20 @@ window.SP_CONTENT = {
      "w": "Finding new loops and getting better on familiar stretches.",
      "items": [
       {
+       "t": "Routes from your training plan",
+       "live": 1,
+       "p": "Tap a workout from your plan and the app builds the routes. Sport, distance and intervals come from your plan and your own pace; there is nothing to set. The intervals land on stretches without traffic lights, roundabouts, crossings or level crossings, so you do not stop halfway through a rep.",
+       "b": [
+        "Every route stays within 10% of the distance your workout asks at your pace",
+        "Two real loops without little out-and-back bits, and always an out-and-back route",
+        "While you record, the app counts down your intervals, with a cue at the start and end",
+        "Afterwards, your time, distance and pace per interval",
+        "For clubs too: a coach adds a route with intervals to the club session",
+        "Traffic lights and crossings come from OpenStreetMap; nobody knows whether a light will be green"
+       ],
+       "s": "Your intervals land on stretches without lights or roundabouts."
+      },
+      {
        "t": "Routes from your address",
        "live": 1,
        "p": "Pick your sport and distance: the app builds loops from your address or a point you choose, along the paths members use most. With photos that members with a public profile took along the way.",
@@ -1294,6 +1538,7 @@ window.SP_CONTENT = {
        "live": 1,
        "p": "Turn any stretch of your route into a segment. Everyone who passes it and has leaderboards switched on is counted automatically.",
        "b": [
+        "139 fixed segments in the Netherlands, from the Amerongse Berg to the Ronde Hoep",
         "Leaderboard for your own city or for everyone",
         "See how many seconds you are off the fastest time",
         "Your best time is found across all your activities"
@@ -1310,6 +1555,16 @@ window.SP_CONTENT = {
         "Those who do not contribute do not see the shared map"
        ],
        "s": "Where you and your city train the most."
+      },
+      {
+       "t": "Weather on your route",
+       "live": 1,
+       "p": "Pick your start time and see where rain is likely on the way, where you will have a headwind and whether a low sun will be in your eyes. With clothing advice for the coldest moment of your ride or run.",
+       "b": [
+        "If it rains, the app looks for a drier time to leave",
+        "Clothing advice per sport, adjustable or off"
+       ],
+       "s": "Rain, wind and sun on the way, and what to wear."
       }
      ]
     },
@@ -1331,13 +1586,14 @@ window.SP_CONTENT = {
       {
        "t": "Training plan",
        "live": 1,
-       "p": "A build-up towards your goal in training time, not kilometres. The plan starts from what you do per week now and gives every session a suggested workout. It follows fixed rules and has not yet been reviewed by a coach.",
+       "p": "A plan in three steps: your sport and goal, what you want to improve, and your time and equipment. In training time, not kilometres, and it starts from what you do now. It follows fixed rules and has not yet been reviewed by a coach.",
        "b": [
-        "From 5 km to marathon, 100 and 160 km rides, or building fitness without a race",
-        "Every session with a duration and a workout, for example 6 × 3 minutes hard",
-        "About 8% more per week, a recovery week every fourth week, a taper before race day"
+        "From your first 5 km to the marathon and rides up to 200 km, a race from the list or your own goal",
+        "Your other sports on fixed days: nothing on match day, only a shake-out the day before",
+        "Change your days and number of sessions without starting over",
+        "Every run or ride has a Route button; strength opens the gym session"
        ],
-       "s": "A build-up to your goal from what you do now."
+       "s": "A build-up to your goal, around your other sports."
       },
       {
        "t": "Strength training per set",
@@ -1449,11 +1705,11 @@ window.SP_CONTENT = {
       {
        "t": "Direct link with your watch",
        "live": 0,
-       "p": "Garmin, Oura and Whoop already come in through Apple Health and Health Connect. Direct links with Garmin, Oura, Whoop, Wahoo, COROS and Polar will follow; members vote on the order.",
+       "p": "Whoop is linked directly and in testing: workouts, recovery, HRV and sleep come in by themselves. Garmin, Oura and Polar will follow. Until then every brand works through Apple Health, Health Connect or files.",
        "b": [
-        "Until then every brand works through files or your phone"
+        "With Garmin, your planned workouts and routes will also go to your watch"
        ],
-       "s": "Garmin, Oura and Whoop connected directly."
+       "s": "Whoop linked; Garmin, Oura and Polar to follow."
       }
      ]
     }
@@ -1653,7 +1909,7 @@ window.SP_CONTENT = {
     ],
     [
      "Does it work with my watch?",
-     "In the test version you import files from any brand. The phone app syncs through Apple Health and Health Connect. Direct links with watch brands follow after that."
+     "Yes. The phone app picks up your workouts, heart rate and sleep through Apple Health and Health Connect, you can link Whoop directly, and you can upload files from any brand. A direct link with Garmin will follow."
     ],
     [
      "Can I bring my Strava history?",
@@ -1669,7 +1925,7 @@ window.SP_CONTENT = {
     ],
     [
      "Who is behind it?",
-     "Splithood was started by Philippe Brand from Amersfoort in the Netherlands. He was a professional tennis player and still does a lot of sport: besides tennis he runs, mountain bikes, rides a road bike and trains in the gym. That took a handful of apps that do not talk to each other. He was looking for one place where it all comes together, and when it did not exist, he started Splithood. The company behind Splithood is being set up now; its details will appear here once it exists."
+     "Splithood was started by Philippe Brand from Amersfoort in the Netherlands. He was a professional tennis player and still does a lot of sport: besides tennis he runs, mountain bikes, rides a road bike and trains in the gym. That took a handful of apps that do not talk to each other. He was looking for one place where it all comes together, and when it did not exist, he started Splithood. Splithood is a service of Movli Academy B.V. (Chamber of Commerce 42063466) in Amersfoort, Philippe’s company."
     ]
    ]
   },
@@ -1712,10 +1968,10 @@ window.SP_CONTENT = {
   },
   "foot": {
    "tag": "The sports app owned by its athletes.",
-   "company": "Amersfoort, the Netherlands · hallo@splithood.com",
+   "company": "Splithood is a service of Movli Academy B.V. · Chamber of Commerce 42063466 · Voltastraat 1, 3817 KL Amersfoort, the Netherlands · hallo@splithood.com",
    "legalH": "Legal",
    "legal": [
-    "Privacy statement and terms will follow when the app launches."
+    "Terms of use will follow when the app launches."
    ],
    "disc": "This website is not an offer of securities and not investment advice. Investing in a young company carries the risk of losing what you put in."
   }
@@ -1750,7 +2006,7 @@ window.SP_CONTENT = {
    ],
    "qtip": "Welches Training passt heute zu mir?",
    "spar": "Worüber möchtest du dich austauschen? Zum Beispiel deinen Aufbau zu einem Wettkampf, deine Erholung oder dein Material.",
-   "route": "Routen baue ich in der App. Dort suche ich die am besten passenden Runden aus deinem eigenen Logbuch und aus den Routen der Mitglieder in deiner Stadt, und du lädst sie als GPX auf deine Uhr oder deinen Radcomputer.",
+   "route": "Routen baue ich in der App. Tippe dort auf ein Training aus deinem Plan und du bekommst Runden in der richtigen Distanz, mit deinen Intervallen auf Abschnitten ohne Ampel oder Kreisverkehr. Du lädst sie als GPX auf deine Uhr oder deinen Radcomputer.",
    "off": "Frei formulierte Fragen beantworte ich hier, sobald das Sprachmodell angeschlossen ist. Einen Plan bauen geht schon jetzt, mit dem Knopf unten.",
    "err": "Der Coach ist gerade nicht erreichbar. Versuch es später noch einmal.",
    "limit": "Das war die Höchstzahl an Fragen für dieses Probegespräch. In der App geht es weiter.",
@@ -1888,6 +2144,37 @@ window.SP_CONTENT = {
     "eyebrow": "Was du bekommst",
     "h2": "Eine App für dein Training, deine Stadt und deinen Anteil",
     "lead": "Logbuch, Ranglisten, Heatmap, Gruppenausfahrten, Clubs, Forum, Routen und ein Trainingsplan. Was du nicht nutzt, schaltest du selbst aus."
+   },
+   "uniq": {
+    "eyebrow": "Nur bei Splithood",
+    "h2": "Was du noch nirgends gesehen hast",
+    "lead": "Andere Apps schauen vor allem auf Laufen und Radfahren. Splithood rechnet mit deiner ganzen Woche: deinem Plan, deiner Route und jeder Sportart, die du machst.",
+    "items": [
+     [
+      "Eine Route, die dein Training kennt",
+      "Tippe auf ein Training aus deinem Plan und die App baut die Route. Deine Intervalle liegen auf Abschnitten ohne Ampel, Kreisverkehr oder Überweg, damit du nicht mitten im Intervall stehen bleibst. Unterwegs zählt die App die Intervalle herunter."
+     ],
+     [
+      "Immer die richtige Distanz",
+      "Jede Route bleibt innerhalb von 10% dessen, was dein Training in deinem Tempo verlangt. Du bekommst echte Runden ohne kleine Hin-und-zurück-Stücke und immer auch eine Strecke hin und zurück."
+     ],
+     [
+      "Ein Plan, der deine anderen Sportarten kennt",
+      "Gib an, wann du Tennis oder Fußball spielst oder schwimmst und wann dein Spiel ist. Am Spieltag steht nichts im Plan, am Tag davor nur Lockerung, und schweres Krafttraining nie direkt davor."
+     ],
+     [
+      "Ein Plan neben deinem Sport",
+      "Für Tennis, Padel, Fußball, Hockey oder jede andere Sportart: Kraft, Intervalle und Sprints, die zu diesem Sport passen, auf Basis von Metaanalysen und mit den Quellen dazu."
+     ],
+     [
+      "Der Platz ist dein Segment",
+      "Auf jedem Fußballplatz, jeder Tennisanlage und jeder Laufbahn entstehen von selbst Titel: Schnellster, Motor und Platzhirsch. Alles kommt von deiner Uhr, du trägst nichts selbst ein."
+     ],
+     [
+      "Kraft zählt wirklich",
+      "Der Splitscore gibt jedem Training Punkte, mit Herz und Kraft getrennt. Im Gym gibt es Titel pro Studio und eine Rangliste pro Gewichtsklasse. Ein HYROX erkennt die App an deiner Uhr."
+     ]
+    ]
    }
   },
   "feat": {
@@ -1907,7 +2194,7 @@ window.SP_CONTENT = {
        "p": "Einmal verbinden, und Trainings, Herzfrequenz, Schlaf, HRV und Ruhepuls kommen automatisch, auch was deine Garmin, Oura oder Whoop dort ablegt. Das letzte Jahr wird sofort geladen.",
        "b": [
         "iPhone-App in TestFlight, Android-App im Test",
-        "Direkte Verbindungen mit Garmin, Oura und Whoop folgen"
+        "Whoop lässt sich direkt verbinden (im Test); Garmin, Oura und Polar folgen"
        ],
        "s": "Einmal verbinden; Trainings, Puls und Schlaf kommen von selbst."
       },
@@ -1984,17 +2271,6 @@ window.SP_CONTENT = {
        "s": "Deine Pulszonen, deine Form über Wochen und deine schnellsten Zeiten."
       },
       {
-       "t": "Tennis, Padel und Fußball",
-       "live": 1,
-       "p": "Bei Rückschlag- und Mannschaftssportarten holt die App aus dem GPS deiner Uhr, was auch Profisysteme zeigen: Strecke pro Geschwindigkeit, Sprints, Höchstgeschwindigkeit, Beschleunigungen und eine Heatmap, wo du warst. Trag das Ergebnis ein und sieh deine Saison.",
-       "b": [
-        "Fußball: hohe Geschwindigkeit ab 19,8 km/h, Sprints ab 25,2 km/h, erste gegen zweite Halbzeit",
-        "Tennis und Padel: Spiel gegen Pause, geschätzte Ballwechsel und wie schnell dein Puls zwischen den Punkten sinkt",
-        "Asse, Winner und Fehler oder deine Tore und Vorlagen trägst du selbst ein; Uhren speichern keine Schläge"
-       ],
-       "s": "Sprints, Ballwechsel, Heatmap und dein Ergebnis pro Spiel."
-      },
-      {
        "t": "Heute",
        "live": 1,
        "p": "Deine Woche auf einen Blick: gesamte Trainingszeit, ein Balken pro Tag und ein Vergleich mit deinem Schnitt der letzten vier Wochen.",
@@ -2052,6 +2328,88 @@ window.SP_CONTENT = {
      ]
     },
     {
+     "h": "Jede Sportart zählt",
+     "w": "Nicht nur Laufen und Radfahren: Kraft, Teamsport, Rückschlagsport und das Gym bekommen eigene Pläne, Titel und Ranglisten.",
+     "items": [
+      {
+       "t": "Tennis, Padel und Fußball",
+       "live": 1,
+       "p": "Bei Rückschlag- und Mannschaftssportarten holt die App aus dem GPS deiner Uhr, was auch Profisysteme zeigen: Strecke pro Geschwindigkeit, Sprints, Höchstgeschwindigkeit, Beschleunigungen und eine Heatmap, wo du warst. Trag das Ergebnis ein und sieh deine Saison.",
+       "b": [
+        "Fußball: hohe Geschwindigkeit ab 19,8 km/h, Sprints ab 25,2 km/h, erste gegen zweite Halbzeit",
+        "Tennis und Padel: Spiel gegen Pause, geschätzte Ballwechsel und wie schnell dein Puls zwischen den Punkten sinkt",
+        "Asse, Winner und Fehler oder deine Tore und Vorlagen trägst du selbst ein; Uhren speichern keine Schläge"
+       ],
+       "s": "Sprints, Ballwechsel, Heatmap und dein Ergebnis pro Spiel."
+      },
+      {
+       "t": "Plan neben deinem Sport",
+       "live": 1,
+       "p": "Für alle, die Tennis, Padel, Fußball, Hockey oder eine andere Sportart betreiben: eine Mischung aus Kraft, Intervallen, ruhiger Ausdauer und Sprints, ausgerichtet auf das, was du verbessern willst.",
+       "b": [
+        "Wähle Kraft, Ausdauer, Schnelligkeit oder Dauer",
+        "Intervalle und Sprints in der Form deines Sports: kurz und wendig bei Rückschlag- und Teamsport",
+        "Am Spieltag nichts, am Tag davor nur Lockerung",
+        "Auf Basis von Metaanalysen; bei jedem Plan stehen die Quellen"
+       ],
+       "s": "Kraft, Intervalle und Sprints, die zu deinem Sport passen."
+      },
+      {
+       "t": "Orte",
+       "live": 1,
+       "p": "Für Feld- und Bahnsportler ist der Ort selbst das Segment. Wo Mitglieder mit GPS Fußball oder Tennis spielen oder auf der Bahn trainieren, entsteht von selbst ein Ort mit drei Titeln.",
+       "b": [
+        "Schnellster: die höchste Spitzengeschwindigkeit",
+        "Motor: die meisten Meter in einer Einheit",
+        "Platzhirsch: am häufigsten dort in 90 Tagen",
+        "Nie in deiner Privatzone und nicht für Mitglieder unter 18"
+       ],
+       "s": "Der Fußballplatz oder die Tennisanlage als Segment."
+      },
+      {
+       "t": "Rund um die Uhr",
+       "live": 1,
+       "p": "Eine Woche hat 168 Stunden. Jede Stunde, in der du mindestens eine Viertelstunde Sport gemacht hast, färbt eine Kachel, egal welche Sportart und auch ohne GPS. Die Rangliste zählt die Kacheln.",
+       "b": [
+        "Die Nachtstunden zählen nicht für die Rangliste",
+        "Die App zeigt leere Kacheln, die an deinen Block anschließen"
+       ],
+       "s": "Färbe die Stunden deiner Woche, mit jeder Sportart."
+      },
+      {
+       "t": "Splitscore",
+       "live": 1,
+       "p": "Ein Wert für jedes Training und jede Sportart, nach Intensität. Herz und Kraft stehen getrennt, damit eine harte Gym-Einheit genauso zählt wie ein langer Dauerlauf.",
+       "b": [
+        "Herzanteil aus der Zeit in deinen Herzfrequenzzonen",
+        "Kraftanteil aus deinen geloggten Sätzen, schwerer, je näher du an deinem Maximum bist",
+        "Rangliste über vier Wochen, nur mit Gemessenem oder live Geloggtem"
+       ],
+       "s": "Punkte für jede Sportart, mit Herz und Kraft getrennt."
+      },
+      {
+       "t": "Kraft im Studio",
+       "live": 1,
+       "p": "Logge deine Sätze in der App und dein Studio wird ein Ort mit Titeln: Platzhirsch, Arbeitstier und Schwerster Lift. Es gibt auch eine landesweite Rangliste nach Geschlecht und Gewichtsklasse.",
+       "b": [
+        "Benchmarks für Kniebeuge, Kreuzheben, Bankdrücken und Schulterdrücken, auch pro Kilo Körpergewicht",
+        "Nur Sätze, die live in der App geloggt wurden, zählen"
+       ],
+       "s": "Titel pro Studio und eine Rangliste pro Gewichtsklasse."
+      },
+      {
+       "t": "HYROX und GYMRACE",
+       "live": 1,
+       "p": "Die App erkennt ein HYROX oder GYMRACE an den Runden oder der Schrittfrequenz in deiner Uhrdatei und trennt Läufe und Stationen. Du trägst nichts ein.",
+       "b": [
+        "Sieht ein Training aus wie ein HYROX, stellst du es mit einem Tipp um",
+        "Deine Rennzeiten stehen in deinen Benchmarks"
+       ],
+       "s": "Läufe und Stationen von deiner Uhr, ohne Eintippen."
+      }
+     ]
+    },
+    {
      "h": "Gemeinsam Sport treiben",
      "w": "Anerkennung, Freunde und Clubs sorgen dafür, dass du wiederkommst.",
      "items": [
@@ -2091,13 +2449,13 @@ window.SP_CONTENT = {
       {
        "t": "Clubs",
        "live": 1,
-       "p": "Gründe einen Club für deine Laufgruppe oder deinen Radsportverein. Mitglieder sehen die Clubaktivitäten und die Kilometer der anderen.",
+       "p": "Gründe einen Club für deinen Lauftreff oder Radverein. Trainer tragen Trainings in den Clubkalender ein, mit Tempogruppen, einer Höchstzahl und auf Wunsch einer Route mit Intervallen.",
        "b": [
-        "Clubaktivitäten stehen unter dem Namen des Clubs",
-        "Beitreten und verlassen mit einem Tipp",
-        "Der Gründer verwaltet den Club"
+        "Mitglieder antworten pro Termin: ich komme, vielleicht oder kann nicht",
+        "Danach sieht der Trainer von selbst, wer da war, aus den geteilten Aktivitäten",
+        "Absagen oder verschieben mit Grund, und eine Warteliste, die von selbst nachrückt"
        ],
-       "s": "Deine Laufgruppe oder dein Radverein in der App."
+       "s": "Clubtrainings mit Tempogruppen, Route und Anmeldung."
       },
       {
        "t": "Mitteilungen, Nachrichten und Fotos",
@@ -2128,6 +2486,20 @@ window.SP_CONTENT = {
      "w": "Neue Runden finden und auf bekannten Abschnitten besser werden.",
      "items": [
       {
+       "t": "Route aus deinem Trainingsplan",
+       "live": 1,
+       "p": "Tippe auf ein Training aus deinem Plan und die App baut die Routen. Sportart, Distanz und Intervalle kommen aus deinem Plan und deinem eigenen Tempo; du musst nichts einstellen. Die Intervalle liegen auf Abschnitten ohne Ampel, Kreisverkehr, Überweg oder Bahnübergang, damit du nicht mitten im Intervall stehen bleibst.",
+       "b": [
+        "Jede Route bleibt innerhalb von 10% der Distanz, die dein Training in deinem Tempo verlangt",
+        "Zwei echte Runden ohne kleine Hin-und-zurück-Stücke, und immer eine Strecke hin und zurück",
+        "Beim Aufzeichnen zählt die App deine Intervalle herunter, mit einem Signal an Anfang und Ende",
+        "Danach pro Intervall Zeit, Distanz und Tempo",
+        "Auch für Clubs: ein Trainer hängt eine Route mit Intervallen an das Clubtraining",
+        "Ampeln und Überwege kommen aus OpenStreetMap; ob eine Ampel grün ist, weiß niemand"
+       ],
+       "s": "Deine Intervalle liegen auf Abschnitten ohne Ampel oder Kreisverkehr."
+      },
+      {
        "t": "Routen ab deiner Adresse",
        "live": 1,
        "p": "Wähle Sportart und Distanz: Die App plant Runden ab deiner Adresse oder einem Punkt deiner Wahl, entlang der Wege, die Mitglieder am meisten nutzen. Mit Fotos, die Mitglieder mit öffentlichem Profil unterwegs gemacht haben.",
@@ -2154,6 +2526,7 @@ window.SP_CONTENT = {
        "live": 1,
        "p": "Mach aus jedem Stück deiner Route ein Segment. Jeder, der dort vorbeikommt und Ranglisten eingeschaltet hat, zählt automatisch mit.",
        "b": [
+        "139 feste Segmente in den Niederlanden, vom Amerongse Berg bis zur Ronde Hoep",
         "Rangliste für deine Stadt oder für alle",
         "Du siehst, wie viele Sekunden dir zur Bestzeit fehlen",
         "Deine beste Zeit wird in all deinen Aktivitäten erkannt"
@@ -2170,6 +2543,16 @@ window.SP_CONTENT = {
         "Wer nicht beiträgt, sieht die gemeinsame Karte nicht"
        ],
        "s": "Wo du und deine Stadt am meisten trainieren."
+      },
+      {
+       "t": "Wetter auf deiner Route",
+       "live": 1,
+       "p": "Wähle deine Startzeit und sieh, wo unterwegs Regen zu erwarten ist, wo du Gegenwind hast und ob dir die tiefe Sonne ins Gesicht scheint. Mit Kleidungstipp für den kältesten Moment deiner Fahrt oder deines Laufs.",
+       "b": [
+        "Regnet es, sucht die App einen trockeneren Startzeitpunkt",
+        "Kleidungstipp pro Sportart, anpassbar oder abschaltbar"
+       ],
+       "s": "Regen, Wind und Sonne unterwegs, und was du anziehst."
       }
      ]
     },
@@ -2191,13 +2574,14 @@ window.SP_CONTENT = {
       {
        "t": "Trainingsplan",
        "live": 1,
-       "p": "Ein Aufbau zu deinem Ziel in Trainingszeit, nicht in Kilometern. Der Plan beginnt bei dem, was du jetzt pro Woche machst, und gibt jeder Einheit einen Inhalt. Er folgt festen Regeln und wurde noch nicht von einem Trainer geprüft.",
+       "p": "Ein Plan in drei Schritten: deine Sportart und dein Ziel, was du verbessern willst, und deine Zeit und dein Material. In Trainingszeit, nicht in Kilometern, und er startet bei dem, was du jetzt machst. Er folgt festen Regeln und wurde noch nicht von einem Trainer geprüft.",
        "b": [
-        "Von 5 km bis Marathon, Touren über 100 und 160 km oder Fitness aufbauen ohne Wettkampf",
-        "Jede Einheit mit Dauer und Inhalt, zum Beispiel 6 × 3 Minuten hart",
-        "Etwa 8% mehr pro Woche, jede vierte Woche Erholung, Tapering vor dem Wettkampf"
+        "Von deinen ersten 5 km bis zum Marathon und Radtouren bis 200 km, ein Rennen aus der Liste oder dein eigenes Ziel",
+        "Deine anderen Sportarten an festen Tagen: nichts am Spieltag, am Tag davor nur Lockerung",
+        "Tage und Anzahl der Trainings ändern, ohne neu anzufangen",
+        "Bei jedem Lauf oder jeder Radeinheit der Knopf Route, bei Kraft die Gym-Einheit"
        ],
-       "s": "Ein Aufbau zu deinem Ziel, ausgehend von dem, was du jetzt machst."
+       "s": "Ein Aufbau zu deinem Ziel, rund um deine anderen Sportarten."
       },
       {
        "t": "Krafttraining pro Satz",
@@ -2309,11 +2693,11 @@ window.SP_CONTENT = {
       {
        "t": "Direkte Verbindung mit deiner Uhr",
        "live": 0,
-       "p": "Über Apple Health und Health Connect kommen Garmin, Oura und Whoop schon jetzt herein. Direkte Verbindungen mit Garmin, Oura, Whoop, Wahoo, COROS und Polar folgen; die Mitglieder stimmen über die Reihenfolge ab.",
+       "p": "Whoop ist direkt verbunden und im Test: Trainings, Erholung, HRV und Schlaf kommen von selbst. Garmin, Oura und Polar folgen. Bis dahin funktioniert jede Marke über Apple Health, Health Connect oder Dateien.",
        "b": [
-        "Bis dahin funktioniert jede Marke über Dateien oder dein Handy"
+        "Mit Garmin gehen künftig auch deine geplanten Trainings und Routen auf deine Uhr"
        ],
-       "s": "Garmin, Oura und Whoop direkt verbunden."
+       "s": "Whoop verbunden; Garmin, Oura und Polar folgen."
       }
      ]
     }
@@ -2513,7 +2897,7 @@ window.SP_CONTENT = {
     ],
     [
      "Funktioniert es mit meiner Uhr?",
-     "In der Testversion importierst du Dateien jeder Marke. Die Handy-App synchronisiert über Apple Health und Health Connect. Direkte Anbindungen an Uhrenhersteller folgen danach."
+     "Ja. Die Handy-App holt deine Trainings, Herzfrequenz und deinen Schlaf über Apple Health und Health Connect, Whoop verbindest du direkt, und Dateien jeder Marke kannst du hochladen. Eine direkte Verbindung mit Garmin folgt."
     ],
     [
      "Kann ich meine Strava-Historie mitnehmen?",
@@ -2529,7 +2913,7 @@ window.SP_CONTENT = {
     ],
     [
      "Wer steckt dahinter?",
-     "Splithood wurde von Philippe Brand aus Amersfoort in den Niederlanden gegründet. Er war Tennisprofi und macht noch immer viel Sport: Neben Tennis läuft er, fährt Mountainbike und Rennrad und trainiert im Gym. Dafür brauchte er eine Handvoll Apps, die nicht miteinander reden. Er suchte einen Ort, an dem alles zusammenkommt, und als es den nicht gab, gründete er Splithood. Die Gesellschaft hinter Splithood wird gerade gegründet; die Firmendaten folgen hier, sobald es sie gibt."
+     "Splithood wurde von Philippe Brand aus Amersfoort in den Niederlanden gegründet. Er war Tennisprofi und macht noch immer viel Sport: Neben Tennis läuft er, fährt Mountainbike und Rennrad und trainiert im Gym. Dafür brauchte er eine Handvoll Apps, die nicht miteinander reden. Er suchte einen Ort, an dem alles zusammenkommt, und als es den nicht gab, gründete er Splithood. Splithood ist ein Dienst der Movli Academy B.V. (Handelsregister 42063466) in Amersfoort, dem Unternehmen von Philippe."
     ]
    ]
   },
@@ -2572,10 +2956,10 @@ window.SP_CONTENT = {
   },
   "foot": {
    "tag": "Die Sport-App, die den Sportlern gehört.",
-   "company": "Amersfoort, Niederlande · hallo@splithood.com",
+   "company": "Splithood ist ein Dienst der Movli Academy B.V. · Handelsregister (KvK) 42063466 · Voltastraat 1, 3817 KL Amersfoort, Niederlande · hallo@splithood.com",
    "legalH": "Rechtliches",
    "legal": [
-    "Datenschutzerklärung und Nutzungsbedingungen folgen zum Start der App."
+    "Nutzungsbedingungen folgen zum Start der App."
    ],
    "disc": "Diese Website ist kein Angebot von Wertpapieren und keine Anlageberatung. Eine Investition in ein junges Unternehmen birgt das Risiko, den Einsatz zu verlieren."
   }
