@@ -250,6 +250,7 @@ window.SP_CONTENT = {
        "p": "Neem een activiteit op met de gps van je telefoon en zie je route op een echte kaart. Teken zelf een route, deel hem of volg hem onderweg.",
        "b": [
         "Tijd, afstand en tempo live in beeld",
+        "Automatische pauze als je stilstaat, en als je wilt je tijd per kilometer hardop",
         "Bij het volgen zie je hoeveel kilometer je nog hebt en of je van de route af bent",
         "Route als GPX-bestand voor je horloge of fietscomputer"
        ],
@@ -327,6 +328,16 @@ window.SP_CONTENT = {
        "s": "Je zones gaan uit van je eigen test of horloge."
       },
       {
+       "t": "Fitnessleeftijd",
+       "live": 1,
+       "p": "Je VO2max naast het gemiddelde van gezonde mannen en vrouwen per leeftijd, uit een groot Noors onderzoek. Zo zie je of je conditie jonger of ouder is dan je leeftijd.",
+       "b": [
+        "Uit je sporttest, je horloge of je looptijden, met de bron erbij",
+        "Een grove schatting, geen medische uitspraak"
+       ],
+       "s": "Hoe oud je conditie is."
+      },
+      {
        "t": "Herstel en gevoel",
        "live": 1,
        "p": "Geef elke training een cijfer van 1 tot 10 voor hoe zwaar hij voelde, en lees de herstelgegevens van je smartwatch, Oura-ring, Whoop of vergelijkbaar in. Samen laten ze zien wat je lichaam aankan.",
@@ -341,13 +352,14 @@ window.SP_CONTENT = {
       {
        "t": "Slaap en voeding",
        "live": 1,
-       "p": "Slaap komt vanzelf binnen via Apple Health of Health Connect; energie en koolhydraten vul je zelf in als je dat wilt.",
+       "p": "Slaap komt vanzelf binnen via Apple Health, Health Connect of Whoop. Elke avond zegt de app hoeveel slaap je nodig hebt en hoe laat je dan naar bed gaat. Energie en koolhydraten vul je zelf in als je dat wilt.",
        "b": [
-        "Gemiddelde slaap over de laatste zeven nachten",
+        "Je eigen slaapbehoefte, met wat extra na een week te kort",
+        "Bedtijd uit de tijd waarop je opstaat",
         "Alleen zichtbaar voor jou",
         "Uit te zetten als je het niet gebruikt"
        ],
-       "s": "Slaap vanzelf binnen; voeding als je wilt."
+       "s": "Slaap vanzelf binnen, met een bedtijd voor vannacht."
       }
      ]
     },
@@ -372,6 +384,7 @@ window.SP_CONTENT = {
        "p": "Voor wie tennist, padelt, voetbalt, hockeyt of een andere sport doet: een mix van kracht, intervallen, rustige duur en sprints, gericht op wat je wilt verbeteren.",
        "b": [
         "Kies kracht, uithoudingsvermogen, snelheid of duur",
+        "Kies hoeveel tijd je per training hebt, ook later te wijzigen, en zeg hoe lang je nu loopt of fietst",
         "Intervallen en sprints in de vorm van je sport: kort en wendbaar bij racket- en teamsport",
         "Op je wedstrijddag niets, de dag ervoor alleen losmaken",
         "Gebaseerd op meta-analyses; bij elk schema staan de bronnen"
@@ -447,6 +460,16 @@ window.SP_CONTENT = {
         "Je hartslag verberg je met één schakelaar, je privacyzone wordt altijd weggelaten"
        ],
        "s": "Volg leden, zie hun trainingen en geef een split."
+      },
+      {
+       "t": "Deel als plaatje",
+       "live": 1,
+       "p": "Deel een training als plaatje in WhatsApp, Instagram of waar je maar wilt: je afstand, tijd en tempo met de lijn van je route.",
+       "b": [
+        "Zonder kaart en zonder hartslag",
+        "Je privacyzone blijft eruit"
+       ],
+       "s": "Je training als plaatje voor WhatsApp of Instagram."
       },
       {
        "t": "Trainingsmaatjes in je stad",
@@ -602,7 +625,7 @@ window.SP_CONTENT = {
        "b": [
         "Van je eerste 5 km tot marathon en fietstochten tot 200 km, een wedstrijd uit de lijst of je eigen doel",
         "Je andere sporten op vaste dagen: niets op je wedstrijddag, de dag ervoor alleen losmaken",
-        "Dagen en het aantal trainingen wijzigen zonder opnieuw te beginnen",
+        "Dagen, het aantal trainingen en je tijd per training wijzigen zonder opnieuw te beginnen",
         "Bij elke loop- of fietstraining de knop Route, bij kracht de gymsessie"
        ],
        "s": "Een opbouw naar je doel, rond je andere sporten."
@@ -657,6 +680,18 @@ window.SP_CONTENT = {
         "Opslag in de EU, geen verkoop van gegevens"
        ],
        "s": "Jij kiest wat je deelt; je startpunt blijft afgeschermd."
+      },
+      {
+       "t": "Melden en huisregels",
+       "live": 1,
+       "p": "Zie je iets dat niet hoort, dan meld je het bij de training, reactie, foto, route of het profiel. Je ziet het meteen niet meer, en een moderator kijkt ernaar.",
+       "b": [
+        "Melden kan overal waar leden iets delen",
+        "Wie je meldt, hoort niet van wie de melding komt",
+        "Blokkeren met één tik",
+        "Meld een probleem met de app vanuit de instellingen"
+       ],
+       "s": "Melden, blokkeren en een moderator die kijkt."
       },
       {
        "t": "Jouw data, jouw keuze",
@@ -1239,6 +1274,7 @@ window.SP_CONTENT = {
        "p": "Record an activity with your phone’s GPS and see your route on a real map. Draw a route yourself, share it or follow it on the go.",
        "b": [
         "Time, distance and pace live on screen",
+        "Auto-pause when you stop, and if you like your time per kilometre read out loud",
         "While following you see the kilometres left and whether you are off the route",
         "Route as a GPX file for your watch or bike computer"
        ],
@@ -1316,6 +1352,16 @@ window.SP_CONTENT = {
        "s": "Your zones follow your own test or watch."
       },
       {
+       "t": "Fitness age",
+       "live": 1,
+       "p": "Your VO2max next to the average of healthy men and women by age, from a large Norwegian study. See whether your fitness is younger or older than you are.",
+       "b": [
+        "From your lab test, your watch or your running times, with the source shown",
+        "A rough estimate, not a medical statement"
+       ],
+       "s": "How old your fitness is."
+      },
+      {
        "t": "Recovery and feel",
        "live": 1,
        "p": "Rate every session from 1 to 10 for how hard it felt, and bring in the recovery data from your smartwatch, Oura ring, Whoop or similar. Together they show what your body can take.",
@@ -1330,13 +1376,14 @@ window.SP_CONTENT = {
       {
        "t": "Sleep and nutrition",
        "live": 1,
-       "p": "Sleep comes in automatically through Apple Health or Health Connect; you can add energy and carbohydrates yourself if you like.",
+       "p": "Sleep comes in by itself via Apple Health, Health Connect or Whoop. Every evening the app tells you how much sleep you need and what time to go to bed. Fill in energy and carbohydrates yourself if you want to.",
        "b": [
-        "Average sleep over the last seven nights",
+        "Your own sleep need, with a little extra after a short week",
+        "Bedtime based on when you get up",
         "Visible only to you",
-        "Switch it off if you do not use it"
+        "Switch it off if you don’t use it"
        ],
-       "s": "Sleep comes in by itself; nutrition if you like."
+       "s": "Sleep comes in by itself, with a bedtime for tonight."
       }
      ]
     },
@@ -1361,6 +1408,7 @@ window.SP_CONTENT = {
        "p": "For people who play tennis, padel, football, hockey or another sport: a mix of strength, intervals, easy endurance and sprints, aimed at what you want to improve.",
        "b": [
         "Choose strength, endurance, speed or stamina",
+        "Choose how much time you have per session, change it later, and say how long you run or ride now",
         "Intervals and sprints shaped like your sport: short and agile for racket and team sports",
         "Nothing on match day, only a shake-out the day before",
         "Based on meta-analyses; every plan shows its sources"
@@ -1436,6 +1484,16 @@ window.SP_CONTENT = {
         "Hide your heart rate with one switch; your privacy zone is always left out"
        ],
        "s": "Follow members, see their workouts and give a split."
+      },
+      {
+       "t": "Share as an image",
+       "live": 1,
+       "p": "Share a workout as an image on WhatsApp, Instagram or wherever you like: your distance, time and pace with the line of your route.",
+       "b": [
+        "No map and no heart rate",
+        "Your privacy zone stays out"
+       ],
+       "s": "Your workout as an image for WhatsApp or Instagram."
       },
       {
        "t": "Training partners in your city",
@@ -1591,7 +1649,7 @@ window.SP_CONTENT = {
        "b": [
         "From your first 5 km to the marathon and rides up to 200 km, a race from the list or your own goal",
         "Your other sports on fixed days: nothing on match day, only a shake-out the day before",
-        "Change your days and number of sessions without starting over",
+        "Change your days, the number of sessions and your time per session without starting over",
         "Every run or ride has a Route button; strength opens the gym session"
        ],
        "s": "A build-up to your goal, around your other sports."
@@ -1646,6 +1704,18 @@ window.SP_CONTENT = {
         "Stored in the EU, no selling of data"
        ],
        "s": "You choose what you share; your starting point stays hidden."
+      },
+      {
+       "t": "Reporting and house rules",
+       "live": 1,
+       "p": "See something that doesn’t belong? Report it on the workout, comment, photo, route or profile. It disappears for you right away, and a moderator takes a look.",
+       "b": [
+        "Report anything members share",
+        "The member you report doesn’t learn who reported",
+        "Block with one tap",
+        "Report a problem with the app from the settings"
+       ],
+       "s": "Report, block, and a moderator who checks."
       },
       {
        "t": "Your data, your choice",
@@ -2228,6 +2298,7 @@ window.SP_CONTENT = {
        "p": "Zeichne eine Aktivität mit dem GPS deines Handys auf und sieh deine Route auf einer echten Karte. Zeichne selbst eine Route, teile sie oder folge ihr unterwegs.",
        "b": [
         "Zeit, Distanz und Tempo live im Blick",
+        "Automatische Pause, wenn du stehst, und auf Wunsch deine Zeit pro Kilometer als Ansage",
         "Beim Folgen siehst du die verbleibenden Kilometer und ob du von der Route abgekommen bist",
         "Route als GPX-Datei für Uhr oder Radcomputer"
        ],
@@ -2305,6 +2376,16 @@ window.SP_CONTENT = {
        "s": "Deine Zonen richten sich nach deinem Test oder deiner Uhr."
       },
       {
+       "t": "Fitnessalter",
+       "live": 1,
+       "p": "Deine VO2max neben dem Durchschnitt gesunder Männer und Frauen nach Alter, aus einer großen norwegischen Studie. So siehst du, ob deine Fitness jünger oder älter ist als du.",
+       "b": [
+        "Aus deinem Leistungstest, deiner Uhr oder deinen Laufzeiten, mit Quelle",
+        "Eine grobe Schätzung, keine medizinische Aussage"
+       ],
+       "s": "Wie alt deine Fitness ist."
+      },
+      {
        "t": "Erholung und Gefühl",
        "live": 1,
        "p": "Gib jedem Training eine Note von 1 bis 10 dafür, wie hart es sich angefühlt hat, und lies die Erholungsdaten deiner Smartwatch, deines Oura-Rings, deiner Whoop oder eines ähnlichen Geräts ein. Zusammen zeigen sie, was dein Körper verträgt.",
@@ -2319,13 +2400,14 @@ window.SP_CONTENT = {
       {
        "t": "Schlaf und Ernährung",
        "live": 1,
-       "p": "Schlaf kommt automatisch über Apple Health oder Health Connect herein; Energie und Kohlenhydrate trägst du selbst ein, wenn du möchtest.",
+       "p": "Schlaf kommt von selbst über Apple Health, Health Connect oder Whoop. Jeden Abend sagt dir die App, wie viel Schlaf du brauchst und wann du ins Bett gehst. Energie und Kohlenhydrate trägst du selbst ein, wenn du willst.",
        "b": [
-        "Durchschnittlicher Schlaf der letzten sieben Nächte",
+        "Dein eigener Schlafbedarf, mit etwas mehr nach einer kurzen Woche",
+        "Schlafenszeit nach deiner Aufstehzeit",
         "Nur für dich sichtbar",
         "Abschaltbar, wenn du es nicht nutzt"
        ],
-       "s": "Schlaf kommt von selbst; Ernährung, wenn du willst."
+       "s": "Schlaf von selbst, mit einer Schlafenszeit für heute Nacht."
       }
      ]
     },
@@ -2350,6 +2432,7 @@ window.SP_CONTENT = {
        "p": "Für alle, die Tennis, Padel, Fußball, Hockey oder eine andere Sportart betreiben: eine Mischung aus Kraft, Intervallen, ruhiger Ausdauer und Sprints, ausgerichtet auf das, was du verbessern willst.",
        "b": [
         "Wähle Kraft, Ausdauer, Schnelligkeit oder Dauer",
+        "Wähle, wie viel Zeit du pro Training hast, auch später änderbar, und gib an, wie lange du jetzt läufst oder fährst",
         "Intervalle und Sprints in der Form deines Sports: kurz und wendig bei Rückschlag- und Teamsport",
         "Am Spieltag nichts, am Tag davor nur Lockerung",
         "Auf Basis von Metaanalysen; bei jedem Plan stehen die Quellen"
@@ -2425,6 +2508,16 @@ window.SP_CONTENT = {
         "Deine Herzfrequenz blendest du mit einem Schalter aus; deine Privatzone wird immer ausgelassen"
        ],
        "s": "Folge Mitgliedern, sieh ihre Trainings und gib einen Split."
+      },
+      {
+       "t": "Als Bild teilen",
+       "live": 1,
+       "p": "Teile ein Training als Bild auf WhatsApp, Instagram oder wo du willst: Distanz, Zeit und Tempo mit der Linie deiner Route.",
+       "b": [
+        "Ohne Karte und ohne Herzfrequenz",
+        "Deine Privatsphärezone bleibt draußen"
+       ],
+       "s": "Dein Training als Bild für WhatsApp oder Instagram."
       },
       {
        "t": "Trainingspartner in deiner Stadt",
@@ -2580,7 +2673,7 @@ window.SP_CONTENT = {
        "b": [
         "Von deinen ersten 5 km bis zum Marathon und Radtouren bis 200 km, ein Rennen aus der Liste oder dein eigenes Ziel",
         "Deine anderen Sportarten an festen Tagen: nichts am Spieltag, am Tag davor nur Lockerung",
-        "Tage und Anzahl der Trainings ändern, ohne neu anzufangen",
+        "Tage, Anzahl der Trainings und deine Zeit pro Training ändern, ohne neu anzufangen",
         "Bei jedem Lauf oder jeder Radeinheit der Knopf Route, bei Kraft die Gym-Einheit"
        ],
        "s": "Ein Aufbau zu deinem Ziel, rund um deine anderen Sportarten."
@@ -2635,6 +2728,18 @@ window.SP_CONTENT = {
         "Speicherung in der EU, kein Verkauf von Daten"
        ],
        "s": "Du wählst, was du teilst; dein Startpunkt bleibt verborgen."
+      },
+      {
+       "t": "Melden und Hausregeln",
+       "live": 1,
+       "p": "Siehst du etwas, das nicht hierher gehört? Melde es beim Training, Kommentar, Foto, bei der Route oder beim Profil. Es verschwindet für dich sofort, und eine Moderation schaut es sich an.",
+       "b": [
+        "Melden überall, wo Mitglieder etwas teilen",
+        "Das gemeldete Mitglied erfährt nicht, von wem die Meldung kommt",
+        "Mit einem Tipp blockieren",
+        "Ein Problem mit der App aus den Einstellungen melden"
+       ],
+       "s": "Melden, blockieren und eine Moderation, die nachsieht."
       },
       {
        "t": "Deine Daten, deine Entscheidung",
