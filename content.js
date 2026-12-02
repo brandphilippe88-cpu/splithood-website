@@ -172,7 +172,7 @@ window.SP_CONTENT = {
    "uniq": {
     "eyebrow": "Alleen in Splithood",
     "h2": "Wat je nog nergens anders zag",
-    "lead": "Andere apps kijken vooral naar hardlopen en fietsen. Splithood rekent met je hele week: je schema, je route en elke sport die je doet.",
+    "lead": "Splithood rekent met je hele week: je schema, je route en elke sport die je doet.",
     "items": [
      [
       "Een route die je training kent",
@@ -1242,7 +1242,7 @@ window.SP_CONTENT = {
    "uniq": {
     "eyebrow": "Only in Splithood",
     "h2": "Things you have not seen anywhere else",
-    "lead": "Other apps mostly look at running and cycling. Splithood works with your whole week: your plan, your route and every sport you do.",
+    "lead": "Splithood works with your whole week: your plan, your route and every sport you do.",
     "items": [
      [
       "A route that knows your workout",
@@ -2312,7 +2312,7 @@ window.SP_CONTENT = {
    "uniq": {
     "eyebrow": "Nur bei Splithood",
     "h2": "Was du noch nirgends gesehen hast",
-    "lead": "Andere Apps schauen vor allem auf Laufen und Radfahren. Splithood rechnet mit deiner ganzen Woche: deinem Plan, deiner Route und jeder Sportart, die du machst.",
+    "lead": "Splithood rechnet mit deiner ganzen Woche: deinem Plan, deiner Route und jeder Sportart, die du machst.",
     "items": [
      [
       "Eine Route, die dein Training kennt",
