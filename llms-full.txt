@@ -106,10 +106,6 @@ Splithood is a multi-sport app: one app for all your sports. Running, cycling, t
 
 Every sport your watch or phone records: 85 sports in eleven groups. Endurance sports such as running, road cycling, mountain biking, swimming, rowing, skating and hiking, and just as much tennis, padel, football, strength training, HYROX, yoga, boxing, skiing and kitesurfing. Workouts without GPS count towards your week and your Splitscore.
 
-### How is Splithood different from other sports apps such as Strava, Komoot or Garmin Connect?
-
-Splithood works with your whole week instead of a single sport. Every sport counts, strength gets its own score, and your plan and your routes take your other training and your matches into account. You bring your history from Strava or Garmin with your own export. And Splithood is meant to belong to its members: members can become co-owners and vote on what gets built.
-
 ### Can I download Splithood yet?
 
 The iPhone app is available now as a test version through TestFlight, and the Android app is being tested. After that the app comes to the App Store and Google Play. Reserve your spot and you will be the first to hear. The app is currently in Dutch.
@@ -261,10 +257,6 @@ Splithood is een multisport-app: één app voor al je sporten. Hardlopen, fietse
 ### Voor welke sporten is Splithood?
 
 Voor elke sport die je horloge of telefoon vastlegt: 85 sporten in elf groepen. Duursporten zoals hardlopen, wielrennen, mountainbiken, zwemmen, roeien, schaatsen en wandelen, en net zo goed tennis, padel, voetbal, krachttraining, HYROX, yoga, boksen, skiën en kitesurfen. Trainingen zonder gps tellen mee in je week en in je Splitscore.
-
-### Wat is het verschil met andere sportapps zoals Strava, Komoot of Garmin Connect?
-
-Splithood rekent met je hele week in plaats van met één sport. Elke sport telt mee, kracht krijgt een eigen score, en je schema en je routes houden rekening met je andere trainingen en je wedstrijden. Je historie uit Strava of Garmin neem je mee met je eigen export. En Splithood is bedoeld om van de leden te zijn: leden kunnen mede-eigenaar worden en stemmen over wat er gebouwd wordt.
 
 ### Kan ik Splithood al downloaden?
 

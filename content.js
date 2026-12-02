@@ -939,10 +939,6 @@ window.SP_CONTENT = {
      "Voor elke sport die je horloge of telefoon vastlegt: 85 sporten in elf groepen. Duursporten zoals hardlopen, wielrennen, mountainbiken, zwemmen, roeien, schaatsen en wandelen, en net zo goed tennis, padel, voetbal, krachttraining, HYROX, yoga, boksen, skiën en kitesurfen. Trainingen zonder gps tellen mee in je week en in je Splitscore."
     ],
     [
-     "Wat is het verschil met andere sportapps zoals Strava, Komoot of Garmin Connect?",
-     "Splithood rekent met je hele week in plaats van met één sport. Elke sport telt mee, kracht krijgt een eigen score, en je schema en je routes houden rekening met je andere trainingen en je wedstrijden. Je historie uit Strava of Garmin neem je mee met je eigen export. En Splithood is bedoeld om van de leden te zijn: leden kunnen mede-eigenaar worden en stemmen over wat er gebouwd wordt."
-    ],
-    [
      "Kan ik Splithood al downloaden?",
      "De iPhone-app is nu als testversie beschikbaar via TestFlight en de Android-app wordt getest. Daarna komt de app in de App Store en op Google Play. Reserveer je plek, dan hoor je het als eerste."
     ],
@@ -2013,10 +2009,6 @@ window.SP_CONTENT = {
      "Every sport your watch or phone records: 85 sports in eleven groups. Endurance sports such as running, road cycling, mountain biking, swimming, rowing, skating and hiking, and just as much tennis, padel, football, strength training, HYROX, yoga, boxing, skiing and kitesurfing. Workouts without GPS count towards your week and your Splitscore."
     ],
     [
-     "How is Splithood different from other sports apps such as Strava, Komoot or Garmin Connect?",
-     "Splithood works with your whole week instead of a single sport. Every sport counts, strength gets its own score, and your plan and your routes take your other training and your matches into account. You bring your history from Strava or Garmin with your own export. And Splithood is meant to belong to its members: members can become co-owners and vote on what gets built."
-    ],
-    [
      "Can I download Splithood yet?",
      "The iPhone app is available now as a test version through TestFlight, and the Android app is being tested. After that the app comes to the App Store and Google Play. Reserve your spot and you will be the first to hear. The app is currently in Dutch."
     ],
@@ -3085,10 +3077,6 @@ window.SP_CONTENT = {
     [
      "Für welche Sportarten ist Splithood?",
      "Für jede Sportart, die deine Uhr oder dein Handy aufzeichnet: 85 Sportarten in elf Gruppen. Ausdauersport wie Laufen, Rennrad, Mountainbike, Schwimmen, Rudern, Eislaufen und Wandern, und genauso Tennis, Padel, Fußball, Krafttraining, HYROX, Yoga, Boxen, Skifahren und Kitesurfen. Einheiten ohne GPS zählen für deine Woche und deinen Splitscore."
-    ],
-    [
-     "Was ist der Unterschied zu anderen Sport-Apps wie Strava, Komoot oder Garmin Connect?",
-     "Splithood rechnet mit deiner ganzen Woche statt mit einer einzelnen Sportart. Jede Sportart zählt, Kraft bekommt eine eigene Wertung, und dein Plan und deine Routen berücksichtigen deine anderen Einheiten und deine Wettkämpfe. Deine Historie aus Strava oder Garmin bringst du mit deinem eigenen Export mit. Und Splithood soll den Mitgliedern gehören: Mitglieder können Miteigentümer werden und stimmen darüber ab, was gebaut wird."
     ],
     [
      "Kann ich Splithood schon herunterladen?",
