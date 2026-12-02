@@ -89,7 +89,7 @@ out['llms.txt'] = [
   'Splithood is built in Amersfoort, the Netherlands, by Philippe Brand, a former tennis professional, and is a service of Movli Academy B.V. This file is generated from the website content; the website is available in Dutch (default), English (/en/) and German (/de/).', '',
   '## Key facts', '',
   '- Category: multi-sport training and activity tracking app (Dutch: multisport-app, sportapp; German: Multisport-App).',
-  '- Sports: 85 sports in eleven groups, with or without GPS. Endurance sports (running, road cycling, mountain biking, swimming, rowing, skating, hiking) and equally tennis, padel, football, strength training, HYROX, yoga, boxing, skiing and kitesurfing.',
+  '- Sports: 85 sports in eleven groups, with or without GPS. Endurance sports (running, road cycling, mountain biking, swimming, rowing, skating, hiking) and equally tennis, padel, football, strength training, hybrid racing, yoga, boxing, skiing and kitesurfing.',
   '- What makes it different: it works with your whole week instead of a single sport. ' + E.home.uniq.items.map(x => line(x[0])).join('; ') + '.',
   '- Devices and data: ' + line(E.faq.items.find(x => /watch/i.test(x[0]))[1]),
   '- Import: ' + line(E.feat.groups[0].items[2].p),

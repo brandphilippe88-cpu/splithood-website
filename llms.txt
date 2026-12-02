@@ -7,7 +7,7 @@ Splithood is built in Amersfoort, the Netherlands, by Philippe Brand, a former t
 ## Key facts
 
 - Category: multi-sport training and activity tracking app (Dutch: multisport-app, sportapp; German: Multisport-App).
-- Sports: 85 sports in eleven groups, with or without GPS. Endurance sports (running, road cycling, mountain biking, swimming, rowing, skating, hiking) and equally tennis, padel, football, strength training, HYROX, yoga, boxing, skiing and kitesurfing.
+- Sports: 85 sports in eleven groups, with or without GPS. Endurance sports (running, road cycling, mountain biking, swimming, rowing, skating, hiking) and equally tennis, padel, football, strength training, hybrid racing, yoga, boxing, skiing and kitesurfing.
 - What makes it different: it works with your whole week instead of a single sport. A route that knows your workout; Always the right distance; A plan that knows your other sports; A plan alongside your sport; The pitch is your segment; Strength really counts.
 - Devices and data: Yes. The phone app picks up your workouts, heart rate and sleep through Apple Health and Health Connect, you can link Whoop directly, and you can upload files from any brand. A direct link with Garmin will follow.
 - Import: You do not start from zero. Upload the files from your Garmin, Wahoo, COROS, Polar, Suunto or other sports watch, or the zip file of your Garmin or Strava export.

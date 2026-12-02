@@ -33,7 +33,7 @@
 - **Around the clock** (Works in the test version): A week has 168 hours. Every hour in which you trained for at least fifteen minutes colours a tile, whatever the sport and with or without GPS. The leaderboard counts tiles. Night hours do not count for the leaderboard. The app points out empty tiles next to your block.
 - **Splitscore** (Works in the test version): One score for every workout and every sport, based on intensity. Heart and strength are shown separately, so a hard gym session counts just as well as a long endurance run. Heart part from the time in your heart rate zones. Strength part from your logged sets, heavier the closer you are to your maximum. Leaderboard over four weeks, only with what was measured or logged live.
 - **Strength in the gym** (Works in the test version): Log your sets in the app and your gym becomes a place with titles: Local, Workhorse and Heaviest lift. There is also a national leaderboard by sex and weight class. Benchmarks for squat, deadlift, bench press and shoulder press, also per kilo of body weight. Only sets logged live in the app count.
-- **HYROX and GYMRACE** (Works in the test version): The app recognises a HYROX or GYMRACE from the laps or the cadence in your watch file and splits runs and stations. You fill in nothing. If a workout looks like a HYROX, you switch it with one tap. Your race times appear in your benchmarks.
+- **Hybrid races** (Works in the test version): The app recognises a hybrid race, such as a HYROX or GYMRACE, from the laps or the cadence in your watch file and splits runs and stations. You fill in nothing. Splithood is not affiliated with HYROX or GYMRACE. If a workout looks like a hybrid race, you switch it with one tap. Your race times appear in your benchmarks.
 
 ### Training together
 
@@ -83,7 +83,7 @@
 - **A plan that knows your other sports**: Tell the app when you play tennis, football or swim, and when your match is. Nothing is planned on match day, the day before is an easy shake-out, and heavy strength work never comes right before it.
 - **A plan alongside your sport**: For tennis, padel, football, hockey or any other sport: strength, intervals and sprints that suit that sport, based on meta-analyses, with the sources shown.
 - **The pitch is your segment**: Every football pitch, tennis club and running track gets its own titles: Fastest, Engine and Local. It all comes from your watch; you enter nothing yourself.
-- **Strength really counts**: The Splitscore gives every workout points, with heart and strength shown separately. In the gym: titles per gym and a leaderboard per weight class. The app recognises a HYROX from your watch.
+- **Strength really counts**: The Splitscore gives every workout points, with heart and strength shown separately. In the gym: titles per gym and a leaderboard per weight class. The app recognises a hybrid race from your watch.
 
 ## Owned by its members
 
@@ -104,7 +104,7 @@ Splithood is a multi-sport app: one app for all your sports. Running, cycling, t
 
 ### Which sports does Splithood support?
 
-Every sport your watch or phone records: 85 sports in eleven groups. Endurance sports such as running, road cycling, mountain biking, swimming, rowing, skating and hiking, and just as much tennis, padel, football, strength training, HYROX, yoga, boxing, skiing and kitesurfing. Workouts without GPS count towards your week and your Splitscore.
+Every sport your watch or phone records: 85 sports in eleven groups. Endurance sports such as running, road cycling, mountain biking, swimming, rowing, skating and hiking, and just as much tennis, padel, football, strength training, hybrid racing, yoga, boxing, skiing and kitesurfing. Workouts without GPS count towards your week and your Splitscore.
 
 ### Can I download Splithood yet?
 
@@ -185,7 +185,7 @@ Splithood was started by Philippe Brand from Amersfoort in the Netherlands. He w
 - **De klok rond** (Werkt in de testversie): Een week heeft 168 uur. Elk uur waarin je minstens een kwartier sportte kleurt een tegel, welke sport ook en ook zonder gps. De ranglijst gaat op het aantal tegels. De nachturen tellen niet voor de ranglijst. De app wijst lege tegels aan die aansluiten op je blok.
 - **Splitscore** (Werkt in de testversie): Eén score voor elke training en elke sport, op basis van intensiteit. Hart en kracht staan apart, zodat een zware gymsessie net zo goed telt als een lange duurloop. Hartdeel uit de tijd in je hartslagzones. Krachtdeel uit je gelogde sets, zwaarder naarmate je dichter bij je maximum zit. Ranglijst over vier weken, alleen met wat gemeten of live gelogd is.
 - **Kracht in de sportschool** (Werkt in de testversie): Log je sets in de app en je sportschool wordt een plek met titels: Huisbaas, Werkpaard en Zwaarste lift. Er is ook een landelijke ranglijst per geslacht en gewichtsklasse. Benchmarks voor squat, deadlift, bankdrukken en shoulder press, ook per kilo lichaamsgewicht. Alleen sets die live in de app gelogd zijn tellen mee.
-- **HYROX en GYMRACE** (Werkt in de testversie): De app herkent een HYROX of GYMRACE uit de rondes of de pasfrequentie in je horlogebestand en zet runs en stations apart. Je vult niets in. Lijkt een training op een HYROX, dan zet je hem met één tik om. Je racetijden staan in je benchmarks.
+- **Hybride races** (Werkt in de testversie): De app herkent een hybride race, zoals een HYROX of GYMRACE, uit de rondes of de pasfrequentie in je horlogebestand en zet runs en stations apart. Je vult niets in. Splithood is niet verbonden aan HYROX of GYMRACE. Lijkt een training op een hybride race, dan zet je hem met één tik om. Je racetijden staan in je benchmarks.
 
 ### Samen sporten
 
@@ -235,7 +235,7 @@ Splithood was started by Philippe Brand from Amersfoort in the Netherlands. He w
 - **Een schema dat je andere sporten kent**: Geef op wanneer je tennist, voetbalt of zwemt en wanneer je wedstrijd is. Op je wedstrijddag staat er niets, de dag ervoor alleen losmaken, en zware kracht nooit vlak ervoor.
 - **Een schema naast je sport**: Voor tennis, padel, voetbal, hockey of elke andere sport: kracht, intervallen en sprints die bij die sport passen, op basis van meta-analyses, met de bronnen erbij.
 - **Het veld is je segment**: Op elk voetbalveld, tennispark en atletiekbaan ontstaan vanzelf titels: Snelste, Motor en Huisbaas. Alles komt uit je horloge, je vult niets zelf in.
-- **Kracht telt echt mee**: De Splitscore geeft elke training punten, met hart en kracht apart. In de gym titels per sportschool en een ranglijst per gewichtsklasse. Een HYROX herkent de app uit je horloge.
+- **Kracht telt echt mee**: De Splitscore geeft elke training punten, met hart en kracht apart. In de gym titels per sportschool en een ranglijst per gewichtsklasse. Een hybride race herkent de app uit je horloge.
 
 ## Van de leden, voor de leden
 
@@ -256,7 +256,7 @@ Splithood is een multisport-app: één app voor al je sporten. Hardlopen, fietse
 
 ### Voor welke sporten is Splithood?
 
-Voor elke sport die je horloge of telefoon vastlegt: 85 sporten in elf groepen. Duursporten zoals hardlopen, wielrennen, mountainbiken, zwemmen, roeien, schaatsen en wandelen, en net zo goed tennis, padel, voetbal, krachttraining, HYROX, yoga, boksen, skiën en kitesurfen. Trainingen zonder gps tellen mee in je week en in je Splitscore.
+Voor elke sport die je horloge of telefoon vastlegt: 85 sporten in elf groepen. Duursporten zoals hardlopen, wielrennen, mountainbiken, zwemmen, roeien, schaatsen en wandelen, en net zo goed tennis, padel, voetbal, krachttraining, hybride races, yoga, boksen, skiën en kitesurfen. Trainingen zonder gps tellen mee in je week en in je Splitscore.
 
 ### Kan ik Splithood al downloaden?
 

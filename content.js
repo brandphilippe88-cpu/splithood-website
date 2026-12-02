@@ -196,7 +196,7 @@ window.SP_CONTENT = {
      ],
      [
       "Kracht telt echt mee",
-      "De Splitscore geeft elke training punten, met hart en kracht apart. In de gym titels per sportschool en een ranglijst per gewichtsklasse. Een HYROX herkent de app uit je horloge."
+      "De Splitscore geeft elke training punten, met hart en kracht apart. In de gym titels per sportschool en een ranglijst per gewichtsklasse. Een hybride race herkent de app uit je horloge."
      ]
     ]
    }
@@ -435,11 +435,11 @@ window.SP_CONTENT = {
        "s": "Titels per sportschool en een ranglijst per gewichtsklasse."
       },
       {
-       "t": "HYROX en GYMRACE",
+       "t": "Hybride races",
        "live": 1,
-       "p": "De app herkent een HYROX of GYMRACE uit de rondes of de pasfrequentie in je horlogebestand en zet runs en stations apart. Je vult niets in.",
+       "p": "De app herkent een hybride race, zoals een HYROX of GYMRACE, uit de rondes of de pasfrequentie in je horlogebestand en zet runs en stations apart. Je vult niets in. Splithood is niet verbonden aan HYROX of GYMRACE.",
        "b": [
-        "Lijkt een training op een HYROX, dan zet je hem met één tik om",
+        "Lijkt een training op een hybride race, dan zet je hem met één tik om",
         "Je racetijden staan in je benchmarks"
        ],
        "s": "Runs en stations uit je horloge, zonder invullen."
@@ -936,7 +936,7 @@ window.SP_CONTENT = {
     ],
     [
      "Voor welke sporten is Splithood?",
-     "Voor elke sport die je horloge of telefoon vastlegt: 85 sporten in elf groepen. Duursporten zoals hardlopen, wielrennen, mountainbiken, zwemmen, roeien, schaatsen en wandelen, en net zo goed tennis, padel, voetbal, krachttraining, HYROX, yoga, boksen, skiën en kitesurfen. Trainingen zonder gps tellen mee in je week en in je Splitscore."
+     "Voor elke sport die je horloge of telefoon vastlegt: 85 sporten in elf groepen. Duursporten zoals hardlopen, wielrennen, mountainbiken, zwemmen, roeien, schaatsen en wandelen, en net zo goed tennis, padel, voetbal, krachttraining, hybride races, yoga, boksen, skiën en kitesurfen. Trainingen zonder gps tellen mee in je week en in je Splitscore."
     ],
     [
      "Kan ik Splithood al downloaden?",
@@ -1266,7 +1266,7 @@ window.SP_CONTENT = {
      ],
      [
       "Strength really counts",
-      "The Splitscore gives every workout points, with heart and strength shown separately. In the gym: titles per gym and a leaderboard per weight class. The app recognises a HYROX from your watch."
+      "The Splitscore gives every workout points, with heart and strength shown separately. In the gym: titles per gym and a leaderboard per weight class. The app recognises a hybrid race from your watch."
      ]
     ]
    }
@@ -1505,11 +1505,11 @@ window.SP_CONTENT = {
        "s": "Titles per gym and a leaderboard per weight class."
       },
       {
-       "t": "HYROX and GYMRACE",
+       "t": "Hybrid races",
        "live": 1,
-       "p": "The app recognises a HYROX or GYMRACE from the laps or the cadence in your watch file and splits runs and stations. You fill in nothing.",
+       "p": "The app recognises a hybrid race, such as a HYROX or GYMRACE, from the laps or the cadence in your watch file and splits runs and stations. You fill in nothing. Splithood is not affiliated with HYROX or GYMRACE.",
        "b": [
-        "If a workout looks like a HYROX, you switch it with one tap",
+        "If a workout looks like a hybrid race, you switch it with one tap",
         "Your race times appear in your benchmarks"
        ],
        "s": "Runs and stations from your watch, without typing."
@@ -2006,7 +2006,7 @@ window.SP_CONTENT = {
     ],
     [
      "Which sports does Splithood support?",
-     "Every sport your watch or phone records: 85 sports in eleven groups. Endurance sports such as running, road cycling, mountain biking, swimming, rowing, skating and hiking, and just as much tennis, padel, football, strength training, HYROX, yoga, boxing, skiing and kitesurfing. Workouts without GPS count towards your week and your Splitscore."
+     "Every sport your watch or phone records: 85 sports in eleven groups. Endurance sports such as running, road cycling, mountain biking, swimming, rowing, skating and hiking, and just as much tennis, padel, football, strength training, hybrid racing, yoga, boxing, skiing and kitesurfing. Workouts without GPS count towards your week and your Splitscore."
     ],
     [
      "Can I download Splithood yet?",
@@ -2336,7 +2336,7 @@ window.SP_CONTENT = {
      ],
      [
       "Kraft zählt wirklich",
-      "Der Splitscore gibt jedem Training Punkte, mit Herz und Kraft getrennt. Im Gym gibt es Titel pro Studio und eine Rangliste pro Gewichtsklasse. Ein HYROX erkennt die App an deiner Uhr."
+      "Der Splitscore gibt jedem Training Punkte, mit Herz und Kraft getrennt. Im Gym gibt es Titel pro Studio und eine Rangliste pro Gewichtsklasse. Ein Hybrid-Rennen erkennt die App an deiner Uhr."
      ]
     ]
    }
@@ -2575,11 +2575,11 @@ window.SP_CONTENT = {
        "s": "Titel pro Studio und eine Rangliste pro Gewichtsklasse."
       },
       {
-       "t": "HYROX und GYMRACE",
+       "t": "Hybrid-Rennen",
        "live": 1,
-       "p": "Die App erkennt ein HYROX oder GYMRACE an den Runden oder der Schrittfrequenz in deiner Uhrdatei und trennt Läufe und Stationen. Du trägst nichts ein.",
+       "p": "Die App erkennt ein Hybrid-Rennen, etwa ein HYROX oder GYMRACE, an den Runden oder der Schrittfrequenz in deiner Uhrdatei und trennt Läufe und Stationen. Du trägst nichts ein. Splithood steht in keiner Verbindung zu HYROX oder GYMRACE.",
        "b": [
-        "Sieht ein Training aus wie ein HYROX, stellst du es mit einem Tipp um",
+        "Sieht ein Training aus wie ein Hybrid-Rennen, stellst du es mit einem Tipp um",
         "Deine Rennzeiten stehen in deinen Benchmarks"
        ],
        "s": "Läufe und Stationen von deiner Uhr, ohne Eintippen."
@@ -3076,7 +3076,7 @@ window.SP_CONTENT = {
     ],
     [
      "Für welche Sportarten ist Splithood?",
-     "Für jede Sportart, die deine Uhr oder dein Handy aufzeichnet: 85 Sportarten in elf Gruppen. Ausdauersport wie Laufen, Rennrad, Mountainbike, Schwimmen, Rudern, Eislaufen und Wandern, und genauso Tennis, Padel, Fußball, Krafttraining, HYROX, Yoga, Boxen, Skifahren und Kitesurfen. Einheiten ohne GPS zählen für deine Woche und deinen Splitscore."
+     "Für jede Sportart, die deine Uhr oder dein Handy aufzeichnet: 85 Sportarten in elf Gruppen. Ausdauersport wie Laufen, Rennrad, Mountainbike, Schwimmen, Rudern, Eislaufen und Wandern, und genauso Tennis, Padel, Fußball, Krafttraining, Hybrid-Rennen, Yoga, Boxen, Skifahren und Kitesurfen. Einheiten ohne GPS zählen für deine Woche und deinen Splitscore."
     ],
     [
      "Kann ich Splithood schon herunterladen?",
