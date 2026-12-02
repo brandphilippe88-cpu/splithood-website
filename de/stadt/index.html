@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<!-- Gemaakt door build/build.js uit content.js en site.js. Pas deze pagina niet met de hand aan. -->
+<html lang="de" data-route="stad">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sport in deiner Stadt: Heatmap, Ranglisten und Clubs | Splithood</title>
+<meta name="description" content="Jede Stadt öffnet bei einer festen Zahl von Mitgliedern. Dann werden die Heatmap und die Ranglisten verfügbar. So öffnest du deine Stadt.">
+<link rel="canonical" href="https://splithood.com/de/stadt/">
+<link rel="alternate" hreflang="nl" href="https://splithood.com/stad/">
+<link rel="alternate" hreflang="en" href="https://splithood.com/en/city/">
+<link rel="alternate" hreflang="de" href="https://splithood.com/de/stadt/">
+<link rel="alternate" hreflang="x-default" href="https://splithood.com/stad/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Splithood">
+<meta property="og:title" content="Sport in deiner Stadt: Heatmap, Ranglisten und Clubs | Splithood">
+<meta property="og:description" content="Jede Stadt öffnet bei einer festen Zahl von Mitgliedern. Dann werden die Heatmap und die Ranglisten verfügbar. So öffnest du deine Stadt.">
+<meta property="og:url" content="https://splithood.com/de/stadt/">
+<meta property="og:locale" content="de_DE">
+<meta property="og:image" content="https://splithood.com/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="text/plain" href="/llms.txt" title="Splithood voor AI-zoekers (llms.txt)">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://splithood.com/#organisatie","name":"Splithood","legalName":"Movli Academy B.V.","url":"https://splithood.com/","logo":"https://splithood.com/img/logo-300.png","email":"hallo@splithood.com","founder":{"@type":"Person","name":"Philippe Brand"},"address":{"@type":"PostalAddress","streetAddress":"Voltastraat 1","postalCode":"3817 KL","addressLocality":"Amersfoort","addressCountry":"NL"}},{"@type":"WebSite","@id":"https://splithood.com/#website","url":"https://splithood.com/","name":"Splithood","alternateName":"Splithood: die Multisport-App für alle deine Sportarten in einer App","inLanguage":["nl","en","de"],"publisher":{"@id":"https://splithood.com/#organisatie"}},{"@type":"WebPage","@id":"https://splithood.com/de/stadt/","url":"https://splithood.com/de/stadt/","name":"Sport in deiner Stadt: Heatmap, Ranglisten und Clubs | Splithood","description":"Jede Stadt öffnet bei einer festen Zahl von Mitgliedern. Dann werden die Heatmap und die Ranglisten verfügbar. So öffnest du deine Stadt.","inLanguage":"de","isPartOf":{"@id":"https://splithood.com/#website"},"about":{"@id":"https://splithood.com/#app"}}]}</script>
+<link rel="icon" type="image/svg+xml" href="/img/mark.svg">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap" rel="stylesheet">
+<style>
+/* Zelfde wereld als de app: lichte neutrale grond, één groen accent, cijfers in Space Grotesk. Lay-out: brede kolom van 1120px, afwisselend tekst links en beeld rechts. */
+:root{--bg:#F3F6F4;--card:#FFFFFF;--ink:#0A1424;--mut:#5B6B66;--line:#DDE5E1;--acc:#167A46;--soft:#E6F3EC;--txt2:#2F3B38;--bar:#C9D6D0;--sun:#4CCB82;--disp:'Space Grotesk',Inter,system-ui,sans-serif;--body:Inter,system-ui,sans-serif;color-scheme:light}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0;padding:0}
+ul,ol{list-style:none}
+a{color:inherit}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--disp);font-weight:600;letter-spacing:-.02em;text-wrap:balance;line-height:1.12}
+h1{font-size:clamp(38px,6vw,68px)}
+h2{font-size:clamp(28px,3.6vw,42px)}
+h3{font-size:20px;letter-spacing:-.01em;line-height:1.3}
+.lead{font-size:clamp(18px,2vw,21px);color:var(--txt2);max-width:34em}
+.eyebrow{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--acc)}
+.mut{color:var(--mut)}.sm{font-size:14px;line-height:1.55}
+section{padding:88px 0;scroll-margin-top:68px}
+.stack{display:flex;flex-direction:column;gap:20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border-radius:12px;border:0;background:var(--acc);color:#fff;font-weight:600;font-size:16px;text-decoration:none;cursor:pointer}
+.btn:hover{background:#11663A}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+.btn.ghost:hover{background:var(--card)}
+header.top{position:sticky;top:0;z-index:10;background:rgba(245,246,244,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:68px}
+.logo{font-family:var(--disp);font-weight:600;font-size:22px;letter-spacing:-.03em;text-decoration:none}
+.logo span{color:var(--acc)}
+nav.main{display:flex;gap:4px;font-size:15px;font-weight:500;overflow-x:auto;scrollbar-width:none}
+nav.main a{text-decoration:none;color:var(--txt2);min-height:44px;display:flex;align-items:center;padding:0 12px;border-radius:8px;white-space:nowrap}
+nav.main a.on{color:var(--ink);font-weight:600;box-shadow:inset 0 -2px 0 var(--acc);border-radius:0}
+nav.main a:hover{color:var(--ink)}
+header.top .row2{display:none}
+@media(max-width:940px){header.top .row1 nav.main{display:none}header.top .row2{display:block;border-top:1px solid var(--line)}header.top .row2 .wrap{min-height:48px}}
+.hero{padding:72px 0 64px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:56px;align-items:center}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:64px;align-items:center}
+@media(max-width:860px){.hero .wrap,.split{grid-template-columns:minmax(0,1fr);gap:40px}section{padding:64px 0}}
+.phone{width:min(300px,100%);margin:0 auto;background:var(--bg);border:10px solid var(--ink);border-radius:38px;padding:22px 16px 0;display:flex;flex-direction:column;gap:12px;box-shadow:0 30px 60px -30px rgba(23,22,43,.45);font-size:13px;line-height:1.4}
+.phone .tabs{display:flex;margin:4px -16px 0;border-top:1px solid var(--line);background:var(--card);border-radius:0 0 28px 28px}
+.phone .tabs span{flex:1;text-align:center;padding:14px 0;font-size:10px;font-weight:500;color:var(--mut)}
+.phone .tabs .on{color:var(--ink);font-weight:600;box-shadow:inset 0 2px 0 var(--acc)}
+.hero{background:radial-gradient(900px 480px at 85% 10%,#D8EFE3 0%,rgba(228,223,253,0) 70%),radial-gradient(700px 420px at 0% 100%,#FFF1CC 0%,rgba(255,241,204,0) 65%)}
+.shots{position:relative;margin:0 auto;width:min(480px,100%);aspect-ratio:480/660}
+.shots img{position:absolute;width:57%;height:auto;border-radius:34px;border:7px solid var(--ink);box-shadow:0 30px 60px -28px rgba(23,22,43,.55);background:#fff;image-rendering:auto;backface-visibility:hidden}
+.shots img:first-child{left:0;top:8%;transform:rotate(-2.5deg)}.shots img:last-child{right:0;top:0;transform:rotate(2deg)}
+.gal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}.gal figure{margin:0;display:flex;flex-direction:column;gap:12px}
+.gal img{width:100%;height:auto;border-radius:22px;border:6px solid var(--ink);display:block;background:#fff}.gal figcaption b{display:block;font-size:16px}.gal figcaption span{font-size:14px;color:var(--mut);line-height:1.5}
+@media(max-width:860px){.gal{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}}
+.mos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.mos figure{position:relative;margin:0;border-radius:18px;overflow:hidden;aspect-ratio:3/2;background:var(--line)}.mos img{display:block;width:100%;height:100%;object-fit:cover}.mos figcaption{position:absolute;left:12px;bottom:12px;background:rgba(255,255,255,.94);color:var(--ink);font-weight:600;font-size:14px;padding:6px 12px;border-radius:99px}
+@media(max-width:700px){.mos{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.mos figcaption{font-size:13px;left:8px;bottom:8px}}
+.sp{padding-top:72px}
+.dots{display:flex;gap:8px;flex-wrap:wrap}.dots span{display:inline-flex;align-items:center;gap:7px;font-size:13px;font-weight:600;padding:6px 12px 6px 10px;border-radius:99px;background:var(--card);border:1px solid var(--line)}.dots i{width:9px;height:9px;border-radius:50%}
+.pc{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}
+.num{font-family:var(--disp);font-weight:500;font-variant-numeric:tabular-nums}
+.lab{font-size:10px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--mut)}
+.bars{display:flex;gap:6px;align-items:flex-end;height:40px;margin-top:10px}
+.bars i{flex:1;border-radius:2px;background:var(--bar)}
+.rank li{display:flex;gap:10px;padding:9px 12px;border-bottom:1px solid var(--line)}
+.rank li:last-child{border:0}.rank li.me{background:var(--soft);font-weight:600;border-radius:0 0 11px 11px}
+.rank b{width:18px;font-family:var(--disp)}.rank span{flex:1}
+.prog{height:6px;border-radius:3px;background:var(--line);overflow:hidden}.prog i{display:block;height:100%;background:var(--acc);border-radius:3px}
+.band{background:var(--ink);color:#fff}
+.band{background:linear-gradient(150deg,#05070D 0%,#0A1B33 60%,#0B3A6E 100%)!important}.band .lead{color:#E2ECE8}.band .eyebrow{color:var(--sun)}.band .mut{color:#B9CBC4}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+@media(max-width:860px){.three{grid-template-columns:minmax(0,1fr)}}
+.step{border-top:2px solid var(--ink);padding-top:18px;display:flex;flex-direction:column;gap:10px}
+.band .step{border-color:#fff}
+.step .n{font-family:var(--disp);font-size:15px;font-weight:600;color:var(--acc)}
+.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.feat>div{background:var(--card);padding:26px;display:flex;flex-direction:column;gap:8px}
+.tag{align-self:flex-start;font-size:12px;font-weight:600;padding:2px 9px;border-radius:20px;border:1px solid var(--bar);color:var(--mut)}
+.tag.live{border-color:var(--acc);color:var(--acc)}
+.figs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.figs .num{font-size:clamp(34px,5vw,56px);line-height:1}
+@media(max-width:560px){.figs{grid-template-columns:minmax(0,1fr)}}
+.tl{display:flex;flex-direction:column}
+.tl li{display:grid;grid-template-columns:150px minmax(0,1fr);gap:24px;padding:20px 0;border-top:1px solid var(--line)}
+.tl li:last-child{border-bottom:1px solid var(--line)}
+@media(max-width:560px){.tl li{grid-template-columns:minmax(0,1fr);gap:4px}}
+details{border-top:1px solid var(--line);padding:4px 0}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:center;min-height:60px;font-weight:600;font-size:18px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-family:var(--disp);font-size:24px;font-weight:500;color:var(--acc)}
+details[open] summary::after{content:"−"}
+details p{padding:0 0 20px;max-width:44em;color:var(--txt2)}
+form{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:30px;display:flex;flex-direction:column;gap:16px}
+label{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:500;color:var(--txt2)}
+input[type=text],input[type=email],select{min-height:50px;border:1px solid var(--bar);border-radius:10px;background:#fff;padding:10px 14px;font-size:16px;width:100%}
+.check{flex-direction:row;align-items:flex-start;gap:10px;font-weight:400}
+.check input{width:20px;height:20px;margin-top:2px;accent-color:var(--acc);flex-shrink:0}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+@media(max-width:560px){.two{grid-template-columns:minmax(0,1fr)}}
+.note{border-left:0;background:var(--soft);border-radius:12px;padding:16px 18px;font-size:14px;line-height:1.55;color:var(--txt2)}
+footer{background:#05070D;color:#B9CBC4;padding:56px 0;font-size:14px;line-height:1.6}
+footer a{color:#fff}
+footer .cols{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(2,minmax(0,1fr));gap:40px}
+@media(max-width:860px){footer .cols{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.lang{display:flex;border:1px solid var(--bar);border-radius:10px;overflow:hidden;flex-shrink:0}
+.lang a{min-width:44px;min-height:40px;display:grid;place-items:center;text-decoration:none;font-size:13px;font-weight:600;color:var(--mut)}
+.lang a[aria-current=true]{background:var(--ink);color:#fff}
+.right{display:flex;gap:12px;align-items:center}
+@media(max-width:560px){.right .btn{display:none}}
+.page{padding:64px 0 88px}
+.page>.wrap>.stack:first-child{max-width:760px}
+.group{display:flex;flex-direction:column;gap:20px;padding-top:56px}
+.group>h2{font-size:clamp(24px,3vw,32px)}
+.ftop{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;padding-top:32px}
+.fnav{display:flex;flex-wrap:wrap;gap:8px}
+.fnav button{display:inline-flex;align-items:center;gap:8px;font:inherit;font-size:14px;font-weight:600;padding:8px 14px 8px 8px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:inherit;cursor:pointer}
+.fnav button span{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:11px;background:var(--acc);color:#fff;font-size:12px}
+.fnav button:hover{border-color:var(--acc)}
+.fgroup{scroll-margin-top:90px}
+.ghead{display:flex;gap:14px;align-items:flex-start}
+.gnum{flex:none;display:grid;place-items:center;width:36px;height:36px;border-radius:18px;background:var(--acc);color:#fff;font-weight:700;margin-top:2px}
+.flist{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(420px,100%),1fr));gap:12px;align-items:start}
+.fitem{background:var(--card);border:1px solid var(--line);border-radius:14px}
+.fitem[open]{border-color:var(--acc)}
+.fitem summary{list-style:none;display:flex;gap:12px;align-items:center;padding:16px 18px;cursor:pointer}
+.fitem summary::-webkit-details-marker{display:none}
+.fitem summary:focus-visible{outline:2px solid var(--acc);outline-offset:2px;border-radius:14px}
+.fdot{flex:none;width:9px;height:9px;border-radius:5px;background:var(--bar)}
+.fdot.live{background:var(--acc)}
+.ftxt{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.ftxt b{font-size:17px}
+.ftxt span{font-size:14px;color:var(--mut);line-height:1.45}
+.fbody{padding:0 18px 18px 39px;display:flex;flex-direction:column;gap:12px}
+.fbody p{font-size:16px;color:var(--txt2);line-height:1.55}
+.fbody ul{display:flex;flex-direction:column;gap:6px;font-size:15px;color:var(--txt2);line-height:1.5}
+.fbody li{padding-left:16px;position:relative}
+.fbody li::before{content:"";position:absolute;left:0;top:.62em;width:6px;height:6px;border-radius:3px;background:var(--acc)}
+.fwhy .fbody{padding-left:18px}
+.fgroup .fitem[open] .ftxt span{display:none}
+@media (max-width:640px){.fnav{flex-wrap:nowrap;overflow-x:auto;margin:0 -24px;padding:0 24px 6px;scrollbar-width:none}.fnav::-webkit-scrollbar{display:none}.fnav button{flex:none}.fbody{padding-left:18px}}
+.fitem summary::after{flex:none;line-height:1}
+.fall{font:inherit;font-size:14px;font-weight:600;background:none;border:0;color:var(--acc);cursor:pointer;padding:8px 4px;text-decoration:underline;text-underline-offset:3px}
+.fgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(330px,100%),1fr));gap:20px}
+.fcard{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px;display:flex;flex-direction:column;gap:12px}
+.fcard ul{display:flex;flex-direction:column;gap:6px;font-size:15px;color:var(--txt2);line-height:1.5}
+.fcard li{padding-left:16px;position:relative}
+.fcard li::before{content:"";position:absolute;left:0;top:.62em;width:6px;height:6px;border-radius:3px;background:var(--acc)}
+.fcard p{font-size:16px;color:var(--txt2)}
+.chat{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px;display:flex;flex-direction:column;gap:18px}
+.chat .log{display:flex;flex-direction:column;gap:10px;max-height:520px;overflow:auto}
+.bub{padding:12px 16px;border-radius:14px;font-size:15px;line-height:1.55;white-space:pre-wrap;overflow-wrap:anywhere}
+.bub.u{align-self:flex-end;max-width:86%;background:var(--soft)}
+.bub.c{background:var(--bg);border:1px solid var(--line);color:var(--txt2)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:44px;padding:0 16px;border-radius:10px;border:1px solid var(--bar);background:var(--card);font:inherit;font-size:14px;font-weight:600;color:var(--ink);cursor:pointer}
+.chip:hover{background:var(--bg)}.chip:disabled,.btn:disabled{opacity:.5;cursor:default}
+textarea{font:inherit;color:inherit;min-height:84px;border:1px solid var(--bar);border-radius:10px;background:#fff;padding:12px 14px;font-size:16px;width:100%;resize:vertical}
+input[type=date]{min-height:50px;border:1px solid var(--bar);border-radius:10px;background:#fff;padding:10px 14px;font-size:16px;width:100%;font:inherit}
+.plan{border:1px solid var(--line);border-radius:14px;padding:16px 18px;display:flex;flex-direction:column;gap:6px;background:var(--card)}
+.plan ol{display:flex;flex-direction:column;margin-top:6px}
+.plan li{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-top:1px solid var(--line);font-size:14px}
+.plan li>span:first-child{display:flex;flex-direction:column;gap:2px}
+.plan li .num{white-space:nowrap}
+.plan .ses{display:flex;flex-direction:column;gap:2px;margin-top:8px}.plan .ses b{font-weight:600}
+.uq{background:var(--card);border-block:1px solid var(--line)}.uq .fcard{background:var(--bg);border-color:var(--line)}.uqn{font-family:var(--disp);font-weight:600;font-size:14px;color:var(--acc);letter-spacing:.04em}
+</style>
+<style id="aarde">
+.logo{display:inline-flex;align-items:center;gap:9px}
+.logo img{display:block;flex-shrink:0}
+.logo .lw{color:inherit!important}
+.hero{background:#05070D url(/img/horizon.webp) center bottom/max(1500px,100%) auto no-repeat!important;color:#fff;padding:80px 0 clamp(200px,24vw,320px)!important}
+.hero h1{color:#fff}
+.hero .lead{color:#C9D8E4}
+.hero .eyebrow{color:#8FD6FF}
+.hero .btn.ghost{color:#fff;border-color:rgba(255,255,255,.55)}
+.hero .btn.ghost:hover{background:rgba(255,255,255,.08)}
+.hero .mut{color:#9FB3C2}
+</style>
+</head>
+<body>
+<div id="site"><header class="top"><div class="row1"><div class="wrap"><a class="logo" href="/de/" aria-label="Splithood"><img src="/img/mark.svg" alt="" width="30" height="30"><span class="lw">split<span>hood</span></span></a><nav class="main" aria-label="Menu"><a href="/de/">Start</a><a href="/de/funktionen/">Funktionen</a><a href="/de/coach/">Coach</a><a href="/de/eigentum/">Eigentum</a><a href="/de/stadt/" class="on" aria-current="page">Deine Stadt</a><a href="/de/fragen/">Fragen</a></nav><div class="right"><div class="lang" role="group" aria-label="Taal, language, Sprache"><a href="/stad/" hreflang="nl" lang="nl" data-lang="nl" aria-label="Nederlands">NL</a><a href="/en/city/" hreflang="en" lang="en" data-lang="en" aria-label="English">EN</a><a href="/de/stadt/" hreflang="de" lang="de" data-lang="de" aria-current="true" aria-label="Deutsch">DE</a></div><a class="btn" href="/de/reservieren/" style="min-height:44px;padding:0 18px;font-size:15px">Platz reservieren</a></div></div></div><div class="row2"><div class="wrap"><nav class="main" aria-label="Menu"><a href="/de/">Start</a><a href="/de/funktionen/">Funktionen</a><a href="/de/coach/">Coach</a><a href="/de/eigentum/">Eigentum</a><a href="/de/stadt/" class="on" aria-current="page">Deine Stadt</a><a href="/de/fragen/">Fragen</a></nav></div></div></header><main><div class="page"><div class="wrap stack" style="gap:56px"><div class="split" style="align-items:start"><div class="stack"><p class="eyebrow">Deine Stadt</p><h1>Gemeinsam schaltet ihr die Karte frei</h1><p class="lead">Eine Heatmap ergibt erst Sinn, wenn genug Touren darin sind, und eine Rangliste, wenn genug Menschen darauf stehen. Deshalb öffnet jede Stadt bei einer festen Zahl von Mitgliedern.</p><p class="mut">Du siehst genau, wie viele Mitglieder noch fehlen. Wer nicht zur Heatmap oder zu den Ranglisten beiträgt, schaut auch nicht zu. So bleibt es fair.</p></div><div class="stack" style="gap:14px"><div class="pc" style="padding:22px"><div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px"><h3>Amersfoort</h3><span class="num">137 <span class="mut">von 200</span></span></div><div class="prog" style="margin:14px 0 12px"><i style="width:68%"></i></div><p class="sm mut">Noch 63 Mitglieder, dann öffnet die Heatmap.</p></div><div class="pc" style="padding:22px"><div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px"><h3>Utrecht</h3><span class="num" style="color:var(--acc)">Offen</span></div><div class="prog" style="margin:14px 0 12px"><i style="width:100%"></i></div><p class="sm mut">412 Mitglieder fahren und laufen hier.</p></div><div class="pc" style="padding:22px"><div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px"><h3>Zeist</h3><span class="num">88 <span class="mut">von 100</span></span></div><div class="prog" style="margin:14px 0 12px"><i style="width:88%"></i></div><p class="sm mut">Noch 12 Mitglieder.</p></div><p class="sm mut">Die Zahlen in diesem Beispiel sind erfunden.</p></div></div><div class="stack" style="gap:28px"><h2>So öffnest du deine Stadt</h2><div class="three"><div class="step"><span class="n">Schritt 1</span><h3>Reserviere deine Nummer</h3><p class="mut">Dein Wohnort zählt sofort für den Stand deiner Stadt.</p></div><div class="step"><span class="n">Schritt 2</span><h3>Bring deinen Club mit</h3><p class="mut">Eine Laufgruppe oder ein Radsportverein bringt auf einmal Dutzende Mitglieder. Dann steht vom ersten Tag an jemand auf der Rangliste.</p></div><div class="step"><span class="n">Schritt 3</span><h3>Teile den Stand</h3><p class="mut">Jedes Mitglied kann den Stand seiner Stadt teilen. Je näher an der Schwelle, desto schneller geht es.</p></div></div></div><div class="cta"><a class="btn" href="/de/reservieren/">Platz reservieren</a></div></div></div></main><footer><div class="wrap cols"><div class="stack" style="gap:12px"><span class="logo" style="color:#fff"><img src="/img/mark.svg" alt="" width="30" height="30"><span class="lw">split<span style="color:#4CCB82">hood</span></span></span><p>Die Sport-App, die den Sportlern gehört.</p><p>Splithood ist ein Dienst der Movli Academy B.V. · Handelsregister (KvK) 42063466 · Voltastraat 1, 3817 KL Amersfoort, Niederlande · hallo@splithood.com</p></div><div class="stack" style="gap:8px"><b style="color:#fff">Splithood</b><a href="/de/">Start</a><a href="/de/funktionen/">Funktionen</a><a href="/de/coach/">Coach</a><a href="/de/eigentum/">Eigentum</a><a href="/de/stadt/">Deine Stadt</a><a href="/de/fragen/">Fragen</a><a href="/de/quellen/">Quellen</a><a href="/privacy.html">Privacy</a><a href="/voorwaarden.html">Nutzungsbedingungen</a></div><div class="stack" style="gap:8px"><b style="color:#fff">Rechtliches</b><span>Missbrauch melden: hallo@splithood.com</span></div></div><div class="wrap" style="margin-top:36px"><p>Diese Website ist kein Angebot von Wertpapieren und keine Anlageberatung. Eine Investition in ein junges Unternehmen birgt das Risiko, den Einsatz zu verlieren.</p></div></footer></div>
+<script src="/config.js"></script>
+<script src="/content.js"></script>
+<script src="/sources.js"></script>
+<script src="/coach-prompt.js"></script>
+<script src="/coach-core.js"></script>
+<script src="/site.js"></script>
+</body>
+</html>

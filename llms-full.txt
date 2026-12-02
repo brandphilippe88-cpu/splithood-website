@@ -1,0 +1,315 @@
+# Splithood: all features and questions
+
+> Splithood is a multi-sport app: one app for all your sports, in which members can become co-owners. Website: https://splithood.com/ (Dutch), https://splithood.com/en/ (English), https://splithood.com/de/ (German). Short version: https://splithood.com/llms.txt
+
+# English
+
+## What the app does
+
+### Your workouts, in by themselves
+
+- **Apple Health and Health Connect** (Works in the test version): Connect once and your workouts, heart rate, sleep, HRV and resting heart rate come in automatically, including what your Garmin, Oura or Whoop writes there. The past year is fetched right away. iPhone app in TestFlight, Android app in testing. Whoop can be linked directly (in test); Garmin, Oura and Polar will follow.
+- **Every sport your watch records** (Works in the test version): Not just cycling and running: 85 sports in eleven groups, from padel and tennis to kitesurfing, ski touring and boxing. Everything your watch records lands in your log, including sessions without GPS. Swimming, rowing, skating, skiing, cross-country skiing, walking and more. Strength, yoga, treadmill and indoor cycling, with time, heart rate and energy. Pace in the unit of the sport: per km, km/h or per 100 metres.
+- **Bring your history** (Works in the test version): You do not start from zero. Upload the files from your Garmin, Wahoo, COROS, Polar, Suunto or other sports watch, or the zip file of your Garmin or Strava export. FIT, TCX and GPX, also packed as .gz or .zip. Files are read on your own device. Duplicate activities are skipped.
+- **Record and map** (Works in the test version): Record an activity with your phone’s GPS and see your route on a real map. Draw a route yourself, share it or follow it on the go. Time, distance and pace live on screen. Auto-pause when you stop, and if you like your time per kilometre read out loud. While following you see the kilometres left and whether you are off the route. Route as a GPX file for your watch or bike computer.
+- **Training log** (Works in the test version): Every session with its route, distance, moving time, pace or speed, elevation gain, average and maximum heart rate and energy. Rename and change the sport afterwards. More than 25 sports. You choose which activities you share.
+
+### Seeing yourself improve
+
+- **Charts for every workout** (Works in the test version): Every workout with detailed charts over time or distance: heart rate coloured by zone, pace or speed, power, cadence, elevation, gradient and temperature. Pinch to zoom. Splits per kilometre, power curve and heart rate drift. What matters per sport: peaks in padel and team sports, runs when skiing. Grade-adjusted pace for running.
+- **Zones, form and records** (Works in the test version): Per session your time in five heart rate zones and your power. Across weeks your fitness and fatigue, and your fastest times. Records over 1, 5 and 10 km, half and full marathon, and 10, 40 and 100 km on the bike. Form calculated from duration and heart rate. Monthly challenges, badges and a year in review.
+- **Today** (Works in the test version): Your week at a glance: total training time, a bar per day and a comparison with your average over the past four weeks. Easy week, in balance or heavy week. Your next group activity. Today’s sleep and nutrition, if you track them.
+- **Weekly review** (Works in the test version): A short text about your week, written by fixed rules. No AI is involved, so it costs nothing extra and you know where the advice comes from. Your longest session of the week. Warns you when you do far more than usual. Takes short nights into account.
+- **Heart rate and lab test** (Works in the test version): Your resting and maximum heart rate and VO2max come from your watch or your test, with the source shown. Upload your exercise test report as a PDF or photo; the app reads the values and your zones follow your measured thresholds. Lactate thresholds, VO2max and zones from the report. Only you see your test results.
+- **Fitness age** (Works in the test version): Your VO2max next to the average of healthy men and women by age, from a large Norwegian study. See whether your fitness is younger or older than you are. From your lab test, your watch or your running times, with the source shown. A rough estimate, not a medical statement.
+- **Recovery and feel** (Works in the test version): Rate every session from 1 to 10 for how hard it felt, and bring in the recovery data from your smartwatch, Oura ring, Whoop or similar. Together they show what your body can take. Heart rate variability, resting heart rate, recovery score and sleep from your device export, or entered by hand. Your rating counts towards your training load, even without a heart rate monitor. Nothing to fill in daily. If you want to, a ten-second check tells the app how you feel. The coach looks at seven days against your own normal, not a single reading, and only suggests an easy day when feel and measurements agree; all of it stays private.
+- **Sleep and nutrition** (Works in the test version): Sleep comes in by itself via Apple Health, Health Connect or Whoop. Every evening the app tells you how much sleep you need and what time to go to bed. Fill in energy and carbohydrates yourself if you want to. Your own sleep need, with a little extra after a short week. Bedtime based on when you get up. Visible only to you. Switch it off if you don’t use it.
+
+### Every sport counts
+
+- **Tennis, padel and football** (Works in the test version): For racket and team sports the app takes from your watch’s GPS what pro systems show too: distance per speed, sprints, top speed, accelerations and a heatmap of where you were. Add the score and see your season. Football: high speed from 19.8 km/h, sprints from 25.2 km/h, first versus second half. Tennis and padel: play versus rest, estimated rallies and how fast your heart rate drops between points. Aces, winners and errors or your goals and assists you add yourself; watches do not store strokes.
+- **A plan alongside your sport** (Works in the test version): For people who play tennis, padel, football, hockey or another sport: a mix of strength, intervals, easy endurance and sprints, aimed at what you want to improve. Choose strength, endurance, speed or stamina. Choose how much time you have per session, change it later, and say how long you run or ride now. Intervals and sprints shaped like your sport: short and agile for racket and team sports. Nothing on match day, only a shake-out the day before. Based on meta-analyses; every plan shows its sources.
+- **Places** (Works in the test version): For field and track athletes, the place itself is the segment. Wherever members play football or tennis or train on the track with GPS, a place appears with three titles. Fastest: the highest top speed. Engine: the most metres in one session. Local: there most often in 90 days. Never inside your privacy zone and not for members under 18.
+- **Around the clock** (Works in the test version): A week has 168 hours. Every hour in which you trained for at least fifteen minutes colours a tile, whatever the sport and with or without GPS. The leaderboard counts tiles. Night hours do not count for the leaderboard. The app points out empty tiles next to your block.
+- **Splitscore** (Works in the test version): One score for every workout and every sport, based on intensity. Heart and strength are shown separately, so a hard gym session counts just as well as a long endurance run. Heart part from the time in your heart rate zones. Strength part from your logged sets, heavier the closer you are to your maximum. Leaderboard over four weeks, only with what was measured or logged live.
+- **Strength in the gym** (Works in the test version): Log your sets in the app and your gym becomes a place with titles: Local, Workhorse and Heaviest lift. There is also a national leaderboard by sex and weight class. Benchmarks for squat, deadlift, bench press and shoulder press, also per kilo of body weight. Only sets logged live in the app count.
+- **HYROX and GYMRACE** (Works in the test version): The app recognises a HYROX or GYMRACE from the laps or the cadence in your watch file and splits runs and stations. You fill in nothing. If a workout looks like a HYROX, you switch it with one tap. Your race times appear in your benchmarks.
+
+### Training together
+
+- **Follow, feed and splits** (Works in the test version): Follow members from your city or club and see their shared activities in your feed. Give a split to show appreciation and leave a comment. Choose per activity whether it appears in the feed. Members see the name, sport, distance, time, heart rate and the line of your route. Hide your heart rate with one switch; your privacy zone is always left out.
+- **Share as an image** (Works in the test version): Share a workout as an image on WhatsApp, Instagram or wherever you like: your distance, time and pace with the line of your route. No map and no heart rate. Your privacy zone stays out.
+- **Training partners in your city** (Works in the test version): Suggestions for members in your own city who go about as fast and as far as you, do the same sport and train at the same moments. You only share averages, your sports, roughly when you train and an age group. Based on your average pace and distance over the past eight weeks. Members only see averages and an age group, never your year of birth. Switch it off with one toggle; under 18 you are not included.
+- **Group activities** (Works in the test version): Sign up for a run or ride near you, or organise one yourself. With distance, pace, start location and a maximum number of participants. Full is full, then a waiting list that moves up by itself. See who is coming. Participation is at your own risk.
+- **Clubs** (Works in the test version): Start a club for your running group or cycling club. Coaches put sessions in the club calendar, with pace groups, a maximum and, if they like, a route with intervals. Members reply per session: coming, maybe or can’t make it. Afterwards the coach sees who was there, from the shared activities. Cancel or move with a reason, and a waiting list that moves up by itself.
+- **Notifications, messages and photos** (Works in the test version): See who gave you a split, commented or started following you. Send a member a private message and add a photo to your activity. Messages are visible only to you and the recipient. Block a member with one tap; that member is not notified. Push notifications come with the phone app.
+- **Forum with real kilometres** (Works in the test version): Three sections: gear, routes and events. A review of a tyre or shoe shows how many kilometres the writer has in their log. Reply to posts and report them. Delete your own posts yourself. Moderated by the administrator.
+
+### Routes and segments
+
+- **Routes from your training plan** (Works in the test version): Tap a workout from your plan and the app builds the routes. Sport, distance and intervals come from your plan and your own pace; there is nothing to set. The intervals land on stretches without traffic lights, roundabouts, crossings or level crossings, so you do not stop halfway through a rep. Every route stays within 10% of the distance your workout asks at your pace. Two real loops without little out-and-back bits, and always an out-and-back route. While you record, the app counts down your intervals, with a cue at the start and end. Afterwards, your time, distance and pace per interval. For clubs too: a coach adds a route with intervals to the club session. Traffic lights and crossings come from OpenStreetMap; nobody knows whether a light will be green.
+- **Routes from your address** (Works in the test version): Pick your sport and distance: the app builds loops from your address or a point you choose, along the paths members use most. With photos that members with a public profile took along the way. Route planner based on OpenStreetMap. Your address stays private and gets a privacy zone. As GPX for your watch or bike computer.
+- **Share routes** (Works in the test version): Share a completed activity as a route, with a note on surface or traffic. Others load it onto their bike computer or watch as a GPX file. Only the line and the distance are shared, no times or heart rate. Your privacy zone is left out. Routes from your own city come first.
+- **Segments and leaderboards** (Works in the test version): Turn any stretch of your route into a segment. Everyone who passes it and has leaderboards switched on is counted automatically. 139 fixed segments in the Netherlands, from the Amerongse Berg to the Ronde Hoep. Leaderboard for your own city or for everyone. See how many seconds you are off the fastest time. Your best time is found across all your activities.
+- **Heatmap** (Works in the test version): Your own map shows where you ride and run most. The shared map of your city opens once there are enough members. A visible count per city: how many members are still needed. You contribute anonymously, without times or names. Those who do not contribute do not see the shared map.
+- **Weather on your route** (Works in the test version): Pick your start time and see where rain is likely on the way, where you will have a headwind and whether a low sun will be in your eyes. With clothing advice for the coldest moment of your ride or run. If it rains, the app looks for a drier time to leave. Clothing advice per sport, adjustable or off.
+
+### Training with a plan
+
+- **Coach** (Works in the test version): A coach in the app that knows your log. It suggests today’s workout, builds a plan towards your goal, finds a route and thinks along when you want to spar. Today’s workout, plans and routes follow fixed rules and cost no computing power. Only a free-form question goes to a small language model, with a short summary of your training. Your name, your town and your routes are not sent, and the coach gives no medical advice.
+- **Training plan** (Works in the test version): A plan in three steps: your sport and goal, what you want to improve, and your time and equipment. In training time, not kilometres, and it starts from what you do now. It follows fixed rules and has not yet been reviewed by a coach. From your first 5 km to the marathon and rides up to 200 km, a race from the list or your own goal. Your other sports on fixed days: nothing on match day, only a shake-out the day before. Change your days, the number of sessions and your time per session without starting over. Every run or ride has a Route button; strength opens the gym session.
+- **Strength training per set** (Works in the test version): Log every set with weight, reps and how many you had left. The app fills in what you did last time, tells you when to go heavier and starts the rest timer by itself. Records shown right away; warm-up sets do not count. Sets per muscle group per week, with the 10 to 20 sets from research as a guide. Restart saved workouts in one tap; your watch adds the heart rate.
+- **Gym session made for you** (Works in the test version): Say how much time you have, what equipment there is, how hard you want to train and, if you like, for which sport. The app builds a session with warm-up, exercises, sets, reps, rest and cool-down. From 15 to 90 minutes, at home with nothing or in a fully equipped gym. Aimed at running, cycling, tennis or padel, swimming or team sports. Exercise not available? Swap it with one tap. Afterwards everything is in your training log. Sets, reps and rest follow meta-analyses on strength training; each session shows which ones.
+- **Gear and manual entries** (Works in the test version): Keep track of the kilometres on your bike or shoes, and add a workout without a watch yourself. Add an activity by hand as well. Default gear per sport. A nudge when your shoes pass 700 km.
+
+### You decide
+
+- **Privacy** (Works in the test version): You decide what you share. What you do not share, only you can see. A privacy zone also keeps 400 metres around your start point out of the heatmap, segments and shared routes. Take all your data with you in one go. Erase everything of yours with one button. Stored in the EU, no selling of data.
+- **Reporting and house rules** (Works in the test version): See something that doesn’t belong? Report it on the workout, comment, photo, route or profile. It disappears for you right away, and a moderator takes a look. Report anything members share. The member you report doesn’t learn who reported. Block with one tap. Report a problem with the app from the settings.
+- **Your data, your choice** (Works in the test version): Splithood does not sell member data. If a researcher, city or company makes an offer, you choose per offer whether to take part, and the full payment is yours. Free users are treated exactly the same as paying members. By default you are out; taking part requires explicit consent per offer. You see in advance who wants the data, which data and what for. You can stop at any time; your name, messages and photos are never supplied.
+- **Models owned by members** (Works in the test version): The training of all members together makes the plans and advice better. You take part by default, without your name, photo or route, and you can switch it off whenever you like. Heart rate, recovery and injuries only count if you switch that on yourself. Members who take part get the improved models; switch it off and you keep the standard rules. A model trained on member data is not sold without a vote of the members.
+- **Modules on and off** (Works in the test version): Eleven parts you switch on and off separately: coach, feed, training partners, leaderboards, heatmap, group activities and clubs, forum, weekly review, sleep, nutrition and training plan. What is off disappears from your screen. Leaderboards off means your times are not shared. Heatmap off means your routes do not count.
+- **Owner page** (Works in the test version): Your member number, open votes and the company’s open numbers. One member, one vote. You see the result after you have voted.
+
+### Coming up
+
+- **App for iPhone and Android** (In development): The iPhone app is in TestFlight for the first testers; the Android app is being tested. The App Store and Google Play follow after testing.
+- **Direct link with your watch** (In development): Whoop is linked directly and in testing: workouts, recovery, HRV and sleep come in by themselves. Garmin, Oura and Polar will follow. Until then every brand works through Apple Health, Health Connect or files. With Garmin, your planned workouts and routes will also go to your watch.
+
+## Things you have not seen anywhere else
+
+- **A route that knows your workout**: Tap a workout from your plan and the app builds the route. Your intervals land on stretches without traffic lights, roundabouts or crossings, so you do not have to stop halfway through a rep. On the way, the app counts down your intervals.
+- **Always the right distance**: Every route stays within 10% of what your workout asks at your pace. You get real loops without little out-and-back bits, and always an out-and-back route as well.
+- **A plan that knows your other sports**: Tell the app when you play tennis, football or swim, and when your match is. Nothing is planned on match day, the day before is an easy shake-out, and heavy strength work never comes right before it.
+- **A plan alongside your sport**: For tennis, padel, football, hockey or any other sport: strength, intervals and sprints that suit that sport, based on meta-analyses, with the sources shown.
+- **The pitch is your segment**: Every football pitch, tennis club and running track gets its own titles: Fastest, Engine and Local. It all comes from your watch; you enter nothing yourself.
+- **Strength really counts**: The Splitscore gives every workout points, with heart and strength shown separately. In the gym: titles per gym and a leaderboard per weight class. The app recognises a HYROX from your watch.
+
+## Owned by its members
+
+A large part of Splithood is set aside for its members. It becomes available in steps, so people who join later can still become owners. The exact split and the terms will be announced before the first round starts.
+
+- **A foundation holds the shares**: The members’ shares are held by a Dutch foundation. It issues one depositary receipt per share to a member.
+- **You hold the economic interest**: Any rise in value and any distribution go to the receipt holder. The foundation exercises the voting rights, under rules fixed in advance.
+- **Members have a say**: The roadmap and major choices are put to a vote in the app. Every member has one vote.
+- **In rounds**: The members’ part becomes available over several rounds. Those who signed up are the first to hear when a round starts.
+
+This page is not an offer of securities and not investment advice. Signing up is non-binding and gives no right to a depositary receipt. The terms of an issue are set out in the information document published beforehand. Only invest money you can afford to lose.
+
+## What people want to know
+
+### What is Splithood?
+
+Splithood is a multi-sport app: one app for all your sports. Running, cycling, tennis, padel, strength training, swimming and dozens of other sports go into one training log, with or without GPS. You get an analysis of every workout, a training plan that takes your other sports into account, routes, segments, clubs and a coach. Members can become co-owners of the app.
+
+### Which sports does Splithood support?
+
+Every sport your watch or phone records: 85 sports in eleven groups. Endurance sports such as running, road cycling, mountain biking, swimming, rowing, skating and hiking, and just as much tennis, padel, football, strength training, HYROX, yoga, boxing, skiing and kitesurfing. Workouts without GPS count towards your week and your Splitscore.
+
+### How is Splithood different from other sports apps such as Strava, Komoot or Garmin Connect?
+
+Splithood works with your whole week instead of a single sport. Every sport counts, strength gets its own score, and your plan and your routes take your other training and your matches into account. You bring your history from Strava or Garmin with your own export. And Splithood is meant to belong to its members: members can become co-owners and vote on what gets built.
+
+### Can I download Splithood yet?
+
+The iPhone app is available now as a test version through TestFlight, and the Android app is being tested. After that the app comes to the App Store and Google Play. Reserve your spot and you will be the first to hear. The app is currently in Dutch.
+
+### Is Splithood free?
+
+Yes, the basics are free: recording and importing workouts, your log, the analysis of every session, trends, training together, segments and leaderboards. For a training plan, having a route built and questions to the coach you become a member. During the test phase you can try membership for free.
+
+### What does membership cost?
+
+The intended price is 12 euros per year, so 1 euro per month, and less for co-owners. That is what the app costs per member, plus about 1 euro for the reserve. There are no investors demanding a return. We publish the cost per member, so you can check the price yourself, and we set the price again every year.
+
+### Do I have to buy a depositary receipt?
+
+No. You can use the app without being an owner. Owners do pay a lower price.
+
+### What is a depositary receipt for a share?
+
+The members’ shares are held by a foundation, which issues one receipt per share. You hold the economic interest; the foundation exercises the voting rights, under rules fixed in advance.
+
+### Can I lose my money?
+
+Yes. Splithood is a young company without profit. A receipt can lose its value and cannot simply be sold. Only buy with money you can afford to lose.
+
+### Why no ordinary investors?
+
+Investors want their money back, which happens through higher prices or a sale of the company. When members own it, the interest lies in a good app at a fair price.
+
+### Does it work with my watch?
+
+Yes. The phone app picks up your workouts, heart rate and sleep through Apple Health and Health Connect, you can link Whoop directly, and you can upload files from any brand. A direct link with Garmin will follow.
+
+### Can I bring my Strava history?
+
+Yes. You request your own export from Strava and upload the zip file. It is your data.
+
+### What happens to my data?
+
+You choose which activities you share in the feed and whether to take part in leaderboards and the heatmap. Data is stored on servers in the EU and is not sold.
+
+### Is signing up binding?
+
+No. Signing up costs nothing and commits you to nothing. You get a number and are the first to hear when there is something to choose.
+
+### Who is behind it?
+
+Splithood was started by Philippe Brand from Amersfoort in the Netherlands. He was a professional tennis player and still does a lot of sport: besides tennis he runs, mountain bikes, rides a road bike and trains in the gym. That took a handful of apps that do not talk to each other. He was looking for one place where it all comes together, and when it did not exist, he started Splithood. Splithood is a service of Movli Academy B.V. (Chamber of Commerce 42063466) in Amersfoort, Philippe’s company.
+
+# Nederlands
+
+## Wat de app kan
+
+### Je trainingen, vanzelf binnen
+
+- **Apple Health en Health Connect** (Werkt in de testversie): Koppel één keer en je trainingen, hartslag, slaap, HRV en rusthartslag komen vanzelf binnen, ook wat je Garmin, Oura of Whoop daar neerzet. Het afgelopen jaar wordt meteen opgehaald. iPhone-app in TestFlight, Android-app in test. Whoop is rechtstreeks te koppelen (in test); Garmin, Oura en Polar volgen.
+- **Alle sporten van je horloge** (Werkt in de testversie): Niet alleen fietsen en hardlopen: 85 sporten in elf groepen, van padel en tennis tot kitesurfen, toerskiën en boksen. Alles wat je horloge vastlegt komt in je logboek, ook trainingen zonder gps. Zwemmen, roeien, schaatsen, skiën, langlaufen, wandelen en meer. Krachttraining, yoga, loopband en fietsen binnen, met tijd, hartslag en energie. Tempo in de eenheid van de sport: per km, km/u of per 100 meter.
+- **Je historie meenemen** (Werkt in de testversie): Je begint niet bij nul. Upload de bestanden van je Garmin, Wahoo, COROS, Polar, Suunto of ander sporthorloge, of het zip-bestand van je Garmin- of Strava-export. FIT, TCX en GPX, ook ingepakt als .gz of .zip. De bestanden worden op je eigen apparaat uitgelezen. Dubbele activiteiten worden overgeslagen.
+- **Opnemen en kaart** (Werkt in de testversie): Neem een activiteit op met de gps van je telefoon en zie je route op een echte kaart. Teken zelf een route, deel hem of volg hem onderweg. Tijd, afstand en tempo live in beeld. Automatische pauze als je stilstaat, en als je wilt je tijd per kilometer hardop. Bij het volgen zie je hoeveel kilometer je nog hebt en of je van de route af bent. Route als GPX-bestand voor je horloge of fietscomputer.
+- **Logboek** (Werkt in de testversie): Elke training met de route, de afstand, de tijd in beweging, je tempo of snelheid, hoogtemeters, gemiddelde en maximale hartslag en energie. Naam en sport achteraf aan te passen. Ruim 25 sporten. Je kiest zelf welke activiteiten je deelt.
+
+### Zien dat je beter wordt
+
+- **Grafieken per training** (Werkt in de testversie): Elke training met gedetailleerde grafieken over de tijd of de afstand: hartslag gekleurd per zone, tempo of snelheid, vermogen, cadans, hoogte, hellingsgraad en temperatuur. Knijp om in te zoomen. Splits per kilometer, vermogenscurve en hartslagdrift. Per sport wat ertoe doet: pieken bij padel en teamsport, afdalingen bij skiën. Tempo gecorrigeerd voor helling bij hardlopen.
+- **Zones, vorm en records** (Werkt in de testversie): Per training je tijd in vijf hartslagzones en je vermogen. Over weken heen je conditie en vermoeidheid, en je snelste tijden. Records op 1, 5 en 10 km, halve en hele marathon, en 10, 40 en 100 km op de fiets. Vorm berekend uit duur en hartslag. Uitdagingen per maand, badges en een jaaroverzicht.
+- **Vandaag** (Werkt in de testversie): Je week in één oogopslag: totale trainingstijd, een balk per dag en een vergelijking met je gemiddelde van de afgelopen vier weken. Rustige week, in balans of zware week. Je eerstvolgende groepsactiviteit. Slaap en voeding van vandaag, als je die bijhoudt.
+- **Weekanalyse** (Werkt in de testversie): Een korte tekst over je week, opgesteld met vaste regels. Er komt geen AI aan te pas, dus het kost niets extra en je weet waar het advies vandaan komt. Je langste training van de week. Waarschuwt als je veel meer doet dan je gewend bent. Houdt rekening met korte nachten.
+- **Hartslag en sporttest** (Werkt in de testversie): Je rust- en maximale hartslag en VO2max komen van je horloge of uit je test, met de bron erbij. Upload het rapport van je inspanningstest als PDF of foto; de app haalt de waarden eruit en je zones gaan uit van je gemeten drempels. Lactaatdrempels, VO2max en zones uit het rapport. Alleen jij ziet je testuitslagen.
+- **Fitnessleeftijd** (Werkt in de testversie): Je VO2max naast het gemiddelde van gezonde mannen en vrouwen per leeftijd, uit een groot Noors onderzoek. Zo zie je of je conditie jonger of ouder is dan je leeftijd. Uit je sporttest, je horloge of je looptijden, met de bron erbij. Een grove schatting, geen medische uitspraak.
+- **Herstel en gevoel** (Werkt in de testversie): Geef elke training een cijfer van 1 tot 10 voor hoe zwaar hij voelde, en lees de herstelgegevens van je smartwatch, Oura-ring, Whoop of vergelijkbaar in. Samen laten ze zien wat je lichaam aankan. Hartslagvariatie, rusthartslag, herstelscore en slaap uit de export van je meter, of zelf ingevuld. Je cijfer telt mee in je belasting, ook zonder hartslagmeter. Je hoeft niets dagelijks in te vullen. Wil je het wel, dan geef je in tien seconden aan hoe je je voelt. De coach kijkt naar zeven dagen tegen je eigen normaal, niet naar één meting, en stelt pas een lichte dag voor als gevoel en meetwaarden dezelfde kant op wijzen; alles blijft privé.
+- **Slaap en voeding** (Werkt in de testversie): Slaap komt vanzelf binnen via Apple Health, Health Connect of Whoop. Elke avond zegt de app hoeveel slaap je nodig hebt en hoe laat je dan naar bed gaat. Energie en koolhydraten vul je zelf in als je dat wilt. Je eigen slaapbehoefte, met wat extra na een week te kort. Bedtijd uit de tijd waarop je opstaat. Alleen zichtbaar voor jou. Uit te zetten als je het niet gebruikt.
+
+### Elke sport telt
+
+- **Tennis, padel en voetbal** (Werkt in de testversie): Bij racket- en teamsporten haalt de app uit de gps van je horloge wat profsystemen ook laten zien: afstand per snelheid, sprints, topsnelheid, versnellingen en een heatmap van waar je was. Vul de uitslag in en zie je seizoen. Voetbal: hoge snelheid vanaf 19,8 km/u, sprints vanaf 25,2 km/u, eerste tegen tweede helft. Tennis en padel: spel tegen rust, geschat aantal rally’s en hoe snel je hartslag tussen de punten zakt. Aces, winners en fouten of je goals en assists vul je zelf in; horloges slaan slagen niet op.
+- **Schema naast je sport** (Werkt in de testversie): Voor wie tennist, padelt, voetbalt, hockeyt of een andere sport doet: een mix van kracht, intervallen, rustige duur en sprints, gericht op wat je wilt verbeteren. Kies kracht, uithoudingsvermogen, snelheid of duur. Kies hoeveel tijd je per training hebt, ook later te wijzigen, en zeg hoe lang je nu loopt of fietst. Intervallen en sprints in de vorm van je sport: kort en wendbaar bij racket- en teamsport. Op je wedstrijddag niets, de dag ervoor alleen losmaken. Gebaseerd op meta-analyses; bij elk schema staan de bronnen.
+- **Plekken** (Werkt in de testversie): Voor veld- en baansporters is de plek zelf het segment. Waar leden met gps voetballen, tennissen of op de baan staan, ontstaat vanzelf een plek met drie titels. Snelste: de hoogste topsnelheid. Motor: de meeste meters in één keer. Huisbaas: het vaakst geweest in 90 dagen. Nooit binnen je privacyzone en niet voor leden onder de 18.
+- **De klok rond** (Werkt in de testversie): Een week heeft 168 uur. Elk uur waarin je minstens een kwartier sportte kleurt een tegel, welke sport ook en ook zonder gps. De ranglijst gaat op het aantal tegels. De nachturen tellen niet voor de ranglijst. De app wijst lege tegels aan die aansluiten op je blok.
+- **Splitscore** (Werkt in de testversie): Eén score voor elke training en elke sport, op basis van intensiteit. Hart en kracht staan apart, zodat een zware gymsessie net zo goed telt als een lange duurloop. Hartdeel uit de tijd in je hartslagzones. Krachtdeel uit je gelogde sets, zwaarder naarmate je dichter bij je maximum zit. Ranglijst over vier weken, alleen met wat gemeten of live gelogd is.
+- **Kracht in de sportschool** (Werkt in de testversie): Log je sets in de app en je sportschool wordt een plek met titels: Huisbaas, Werkpaard en Zwaarste lift. Er is ook een landelijke ranglijst per geslacht en gewichtsklasse. Benchmarks voor squat, deadlift, bankdrukken en shoulder press, ook per kilo lichaamsgewicht. Alleen sets die live in de app gelogd zijn tellen mee.
+- **HYROX en GYMRACE** (Werkt in de testversie): De app herkent een HYROX of GYMRACE uit de rondes of de pasfrequentie in je horlogebestand en zet runs en stations apart. Je vult niets in. Lijkt een training op een HYROX, dan zet je hem met één tik om. Je racetijden staan in je benchmarks.
+
+### Samen sporten
+
+- **Volgen, feed en splits** (Werkt in de testversie): Volg leden uit je stad of je club en zie hun gedeelde activiteiten in je feed. Geef een split als waardering en laat een reactie achter. Per activiteit kies je of die in de feed komt. Leden zien de naam, sport, afstand, tijd, hartslag en de lijn van je route. Je hartslag verberg je met één schakelaar, je privacyzone wordt altijd weggelaten.
+- **Deel als plaatje** (Werkt in de testversie): Deel een training als plaatje in WhatsApp, Instagram of waar je maar wilt: je afstand, tijd en tempo met de lijn van je route. Zonder kaart en zonder hartslag. Je privacyzone blijft eruit.
+- **Trainingsmaatjes in je stad** (Werkt in de testversie): Suggesties voor leden in je eigen stad die ongeveer even snel en even ver gaan als jij, dezelfde sport doen en op dezelfde momenten sporten. Je deelt alleen gemiddelden, je sporten, grofweg wanneer je sport en een leeftijdsgroep. Op basis van je gemiddelde tempo en afstand van de afgelopen acht weken. Leden zien alleen gemiddelden en een leeftijdsgroep, nooit je geboortejaar. Je zet het met één schakelaar uit; onder de 18 doe je niet mee.
+- **Groepsactiviteiten** (Werkt in de testversie): Meld je aan voor een run of ride bij jou in de buurt, of organiseer er zelf een. Met afstand, tempo, startplaats en een maximum aantal deelnemers. Vol is vol, daarna een wachtlijst die vanzelf doorschuift. Je ziet wie er meegaat. Deelname is op eigen risico.
+- **Clubs** (Werkt in de testversie): Start een club voor je loopgroep of wielervereniging. Trainers zetten trainingen in de clubagenda, met tempogroepen, een maximum en als ze willen een route met blokken. Leden melden zich per keer aan: ik kom, misschien of kan niet. Na afloop ziet de trainer vanzelf wie er was, uit de gedeelde activiteiten. Afzeggen of verplaatsen met een reden, en een wachtlijst die vanzelf doorschuift.
+- **Meldingen, berichten en foto’s** (Werkt in de testversie): Zie wie je een split gaf, reageerde of je ging volgen. Stuur een lid een privébericht en zet een foto bij je activiteit. Berichten zijn alleen zichtbaar voor jou en de ontvanger. Een lid blokkeren kan met één tik; dat lid krijgt daar geen melding van. Pushmeldingen komen met de telefoon-app.
+- **Forum met echte kilometers** (Werkt in de testversie): Drie rubrieken: materiaal, routes en evenementen. Bij een review van een band of schoen zie je hoeveel kilometer de schrijver in zijn logboek heeft staan. Reageren en berichten melden. Je verwijdert je eigen berichten zelf. Moderatie door de beheerder.
+
+### Routes en segmenten
+
+- **Route op je trainingsschema** (Werkt in de testversie): Tik op een training uit je schema en de app bouwt de routes. Sport, afstand en blokken komen uit je schema en je eigen tempo; je hoeft niets in te stellen. De blokken komen op stukken zonder stoplicht, rotonde, oversteek of spoorwegovergang, zodat je niet midden in een interval stilstaat. Elke route blijft binnen 10% van de afstand die je training op jouw tempo vraagt. Twee echte rondes zonder stukjes heen en terug, en altijd een route heen en terug. Tijdens het opnemen telt de app je blokken af, met een seintje bij begin en eind. Na afloop per blok je tijd, afstand en tempo. Ook voor clubs: een trainer zet een route met blokken bij de clubtraining. Stoplichten en oversteken komen uit OpenStreetMap; of een licht op groen staat, weet niemand.
+- **Routes vanaf je adres** (Werkt in de testversie): Kies je sport en afstand: de app maakt rondes vanaf je adres of een punt dat je kiest, langs de paden waar leden het meest sporten. Met foto’s die leden met een openbaar profiel onderweg maakten. Routeplanner op basis van OpenStreetMap. Je adres blijft privé en krijgt een privacyzone. Als GPX naar je horloge of fietscomputer.
+- **Routes delen** (Werkt in de testversie): Deel een gereden activiteit als route, met een toelichting over wegdek of drukte. Anderen zetten hem als GPX op hun fietscomputer of horloge. Alleen de lijn en de afstand worden gedeeld, geen tijden of hartslag. Je privacyzone wordt weggelaten. Routes uit je eigen stad staan bovenaan.
+- **Segmenten en ranglijsten** (Werkt in de testversie): Maak van elk stuk van je route een segment. Iedereen die daar langskomt en ranglijsten aan heeft staan, telt automatisch mee. 139 vaste segmenten in Nederland, van de Amerongse Berg tot de Ronde Hoep. Ranglijst voor je eigen stad of voor iedereen. Je ziet hoeveel seconden je van de snelste tijd af zit. Je beste tijd wordt herkend in al je activiteiten.
+- **Heatmap** (Werkt in de testversie): Je eigen kaart laat zien waar je het meest rijdt en loopt. De gezamenlijke kaart van je stad gaat open zodra er genoeg leden zijn. Zichtbare stand per stad: hoeveel leden er nog nodig zijn. Je draagt anoniem bij, zonder tijden of namen. Wie niet bijdraagt, ziet de gezamenlijke kaart niet.
+- **Weer op je route** (Werkt in de testversie): Kies je vertrektijd en zie waar je onderweg regen kunt verwachten, waar je tegenwind hebt en of de lage zon in je gezicht staat. Met kledingadvies voor het koudste moment van je rit of loop. Regent het, dan zoekt de app een droger vertrekmoment. Kledingadvies per sport, bij te stellen of uit te zetten.
+
+### Trainen met een plan
+
+- **Coach** (Werkt in de testversie): Een coach in de app die je logboek kent. Hij stelt de training van vandaag voor, bouwt een schema naar je doel, zoekt een route en denkt mee als je wilt sparren. De training van vandaag, schema’s en routes volgen vaste regels en kosten geen rekenkracht. Alleen een vrije vraag gaat naar een klein taalmodel, met een korte samenvatting van je training. Je naam, je woonplaats en je routes gaan niet mee, en de coach geeft geen medisch advies.
+- **Trainingsschema** (Werkt in de testversie): Een schema in drie stappen: je sport en doel, wat je wilt verbeteren, en je tijd en materiaal. In trainingstijd, niet in kilometers, en het vertrekt van wat je nu doet. Het volgt vaste regels en is nog niet door een trainer getoetst. Van je eerste 5 km tot marathon en fietstochten tot 200 km, een wedstrijd uit de lijst of je eigen doel. Je andere sporten op vaste dagen: niets op je wedstrijddag, de dag ervoor alleen losmaken. Dagen, het aantal trainingen en je tijd per training wijzigen zonder opnieuw te beginnen. Bij elke loop- of fietstraining de knop Route, bij kracht de gymsessie.
+- **Krachttraining per set** (Werkt in de testversie): Log elke set met gewicht, herhalingen en hoeveel je nog kon. De app vult in wat je vorige keer deed, zegt wanneer je zwaarder kunt en start de rust vanzelf. Records direct in beeld, opwarmsets tellen niet mee. Sets per spiergroep per week, met de 10 tot 20 sets uit onderzoek als richtlijn. Vaste trainingen in één tik opnieuw starten; je horloge vult de hartslag aan.
+- **Gymsessie op maat** (Werkt in de testversie): Geef aan hoeveel tijd je hebt, welk materiaal er is, hoe zwaar je wilt trainen en eventueel voor welke sport. De app stelt een sessie samen met warming-up, oefeningen, sets, herhalingen, rust en cooling-down. Van 15 tot 90 minuten, thuis zonder materiaal of in een volledige sportschool. Gericht op hardlopen, fietsen, tennis of padel, zwemmen of teamsport. Oefening niet beschikbaar? Wissel hem met één tik. Na afloop staat alles in je logboek. Sets, herhalingen en rust volgen meta-analyses over krachttraining; bij elke sessie zie je welke.
+- **Materiaal en zelf invoeren** (Werkt in de testversie): Houd bij hoeveel kilometer er op je fiets of schoenen zit, en voeg een training zonder horloge zelf toe. Ook handmatig een activiteit toevoegen. Standaardmateriaal per sport. Seintje als je schoenen boven de 700 km komen.
+
+### Jij bepaalt
+
+- **Privacy** (Werkt in de testversie): Je bepaalt zelf wat je deelt. Wat je niet deelt, ziet alleen jij. Met een privacyzone blijft 400 meter rond je startpunt ook uit de heatmap, segmenten en gedeelde routes. Al je data in één keer meenemen. Alles van jou wissen met één knop. Opslag in de EU, geen verkoop van gegevens.
+- **Melden en huisregels** (Werkt in de testversie): Zie je iets dat niet hoort, dan meld je het bij de training, reactie, foto, route of het profiel. Je ziet het meteen niet meer, en een moderator kijkt ernaar. Melden kan overal waar leden iets delen. Wie je meldt, hoort niet van wie de melding komt. Blokkeren met één tik. Meld een probleem met de app vanuit de instellingen.
+- **Jouw data, jouw keuze** (Werkt in de testversie): Splithood verkoopt geen gegevens van leden. Komt er een aanbod van een onderzoeker, gemeente of bedrijf, dan kies jij per aanbod of je meedoet, en de volledige vergoeding is voor jou. Voor gratis leden gelden precies dezelfde regels als voor betalende leden. Standaard doe je niet mee; meedoen vraagt een uitdrukkelijke toestemming per aanbod. Je ziet vooraf wie de gegevens wil, welke gegevens en waarvoor. Stoppen kan altijd; je naam, berichten en foto’s worden nooit geleverd.
+- **Modellen van de leden** (Werkt in de testversie): De trainingen van alle leden samen maken de schema’s en adviezen beter. Je doet standaard mee, zonder naam, foto of route, en je zet het uit wanneer je wilt. Hartslag, herstel en blessures tellen alleen mee als je dat zelf aanzet. Wie meedoet krijgt de verbeterde modellen; wie het uitzet houdt de standaardregels. Een model dat met ledengegevens is getraind wordt niet verkocht zonder stemming van de leden.
+- **Modules aan en uit** (Werkt in de testversie): Elf onderdelen die je los aan- en uitzet: coach, feed, trainingsmaatjes, ranglijsten, heatmap, groepsactiviteiten en clubs, forum, weekanalyse, slaap, voeding en trainingsschema. Wat uit staat, verdwijnt uit je scherm. Ranglijsten uit betekent: je tijden worden niet gedeeld. Heatmap uit betekent: je routes tellen niet mee.
+- **Eigenaarspagina** (Werkt in de testversie): Je nummer als lid, lopende stemmingen en de open cijfers van het bedrijf. Eén lid, één stem. Je ziet de uitslag nadat je gestemd hebt.
+
+### Binnenkort
+
+- **App voor iPhone en Android** (In ontwikkeling): De iPhone-app staat in TestFlight voor de eerste testers; de Android-app wordt getest. De App Store en Google Play volgen na de testfase.
+- **Rechtstreekse koppeling met je horloge** (In ontwikkeling): Whoop is rechtstreeks gekoppeld en wordt getest: trainingen, herstel, HRV en slaap komen vanzelf binnen. Garmin, Oura en Polar volgen. Tot die tijd werkt elk merk via Apple Health, Health Connect of bestanden. Met Garmin straks ook je trainingen uit het schema en je routes naar je horloge.
+
+## Wat je nog nergens anders zag
+
+- **Een route die je training kent**: Tik op een training uit je schema en de app bouwt de route. Je blokken vallen op stukken zonder stoplicht, rotonde of oversteek, zodat je niet midden in een interval stilstaat. Onderweg telt de app de blokken af.
+- **Altijd de goede afstand**: Elke route blijft binnen 10% van wat je training op jouw tempo vraagt. Je krijgt echte rondes zonder stukjes heen en terug, en altijd ook een route heen en terug.
+- **Een schema dat je andere sporten kent**: Geef op wanneer je tennist, voetbalt of zwemt en wanneer je wedstrijd is. Op je wedstrijddag staat er niets, de dag ervoor alleen losmaken, en zware kracht nooit vlak ervoor.
+- **Een schema naast je sport**: Voor tennis, padel, voetbal, hockey of elke andere sport: kracht, intervallen en sprints die bij die sport passen, op basis van meta-analyses, met de bronnen erbij.
+- **Het veld is je segment**: Op elk voetbalveld, tennispark en atletiekbaan ontstaan vanzelf titels: Snelste, Motor en Huisbaas. Alles komt uit je horloge, je vult niets zelf in.
+- **Kracht telt echt mee**: De Splitscore geeft elke training punten, met hart en kracht apart. In de gym titels per sportschool en een ranglijst per gewichtsklasse. Een HYROX herkent de app uit je horloge.
+
+## Van de leden, voor de leden
+
+Een groot deel van Splithood is bestemd voor de leden. Dat deel komt in stappen beschikbaar, zodat ook wie later instapt nog eigenaar kan worden. De precieze verdeling en de voorwaarden maken we bekend voordat de eerste ronde start.
+
+- **Een stichting houdt de aandelen**: De aandelen voor de leden staan op naam van een stichting. Die geeft voor elk aandeel één certificaat uit aan een lid.
+- **Jij hebt het economische belang**: Waardestijging en een eventuele uitkering zijn voor de certificaathouder. De stichting oefent het stemrecht uit, binnen regels die vooraf vastliggen.
+- **Leden beslissen mee**: Over de roadmap en grote keuzes wordt gestemd in de app. Elk lid heeft één stem.
+- **In rondes**: Het deel voor de leden komt in meerdere rondes beschikbaar. Wie zich heeft ingeschreven, hoort als eerste wanneer een ronde start.
+
+Deze pagina is geen aanbod van effecten en geen beleggingsadvies. Een inschrijving is vrijblijvend en geeft geen recht op een certificaat. De voorwaarden van een uitgifte staan in het informatiedocument dat vooraf wordt gepubliceerd. Investeer alleen geld dat je kunt missen.
+
+## Wat mensen willen weten
+
+### Wat is Splithood?
+
+Splithood is een multisport-app: één app voor al je sporten. Hardlopen, fietsen, tennis, padel, krachttraining, zwemmen en nog tientallen andere sporten komen in één logboek, met of zonder gps. Je krijgt de analyse van elke training, een trainingsschema dat rekening houdt met je andere sporten, routes, segmenten, clubs en een coach. Leden kunnen mede-eigenaar van de app worden.
+
+### Voor welke sporten is Splithood?
+
+Voor elke sport die je horloge of telefoon vastlegt: 85 sporten in elf groepen. Duursporten zoals hardlopen, wielrennen, mountainbiken, zwemmen, roeien, schaatsen en wandelen, en net zo goed tennis, padel, voetbal, krachttraining, HYROX, yoga, boksen, skiën en kitesurfen. Trainingen zonder gps tellen mee in je week en in je Splitscore.
+
+### Wat is het verschil met andere sportapps zoals Strava, Komoot of Garmin Connect?
+
+Splithood rekent met je hele week in plaats van met één sport. Elke sport telt mee, kracht krijgt een eigen score, en je schema en je routes houden rekening met je andere trainingen en je wedstrijden. Je historie uit Strava of Garmin neem je mee met je eigen export. En Splithood is bedoeld om van de leden te zijn: leden kunnen mede-eigenaar worden en stemmen over wat er gebouwd wordt.
+
+### Kan ik Splithood al downloaden?
+
+De iPhone-app is nu als testversie beschikbaar via TestFlight en de Android-app wordt getest. Daarna komt de app in de App Store en op Google Play. Reserveer je plek, dan hoor je het als eerste.
+
+### Is Splithood gratis?
+
+Ja, de basis is gratis: trainingen opnemen en importeren, je logboek, de analyse van elke training, trends, samen sporten, segmenten en ranglijsten. Voor een trainingsschema, een route laten bouwen en vragen aan de coach word je lid. Tijdens de testfase kun je het lidmaatschap gratis proberen.
+
+### Wat kost het lidmaatschap?
+
+De beoogde prijs is 12 euro per jaar, dus 1 euro per maand, en minder voor mede-eigenaren. Dat is wat de app per lid kost, plus ongeveer 1 euro voor de reserve. Er zijn geen investeerders die rendement eisen. We publiceren de kosten per lid, zodat je de prijs kunt narekenen, en stellen de prijs elk jaar opnieuw vast.
+
+### Ben ik verplicht een certificaat te kopen?
+
+Nee. Je kunt de app gebruiken zonder eigenaar te zijn. Eigenaren betalen wel een lagere prijs.
+
+### Wat is een certificaat van een aandeel?
+
+De aandelen voor de leden worden gehouden door een stichting. Die geeft voor elk aandeel een certificaat uit. Jij hebt het economische belang; de stichting oefent het stemrecht uit, binnen regels die vooraf vastliggen.
+
+### Kan ik mijn geld kwijtraken?
+
+Ja. Splithood is een jong bedrijf zonder winst. Een certificaat kan zijn waarde verliezen en je kunt het niet zomaar verkopen. Koop alleen met geld dat je kunt missen.
+
+### Waarom geen gewone investeerders?
+
+Investeerders willen hun inleg terugverdienen, en dat gaat via hogere prijzen of verkoop van het bedrijf. Als de leden eigenaar zijn, ligt het belang bij een goede app voor een eerlijke prijs.
+
+### Werkt het met mijn horloge?
+
+Ja. De telefoon-app haalt je trainingen, hartslag en slaap op via Apple Health en Health Connect, Whoop koppel je rechtstreeks, en bestanden van elk merk kun je uploaden. Een rechtstreekse koppeling met Garmin volgt.
+
+### Kan ik mijn Strava-historie meenemen?
+
+Ja. Je vraagt bij Strava je eigen export op en uploadt het zip-bestand. Het zijn jouw gegevens.
+
+### Wat gebeurt er met mijn gegevens?
+
+Je kiest zelf welke activiteiten je deelt in de feed en of je meedoet aan ranglijsten en de heatmap. Gegevens staan op servers in de EU en worden niet verkocht.
+
+### Is een inschrijving bindend?
+
+Nee. Inschrijven kost niets en verplicht je tot niets. Je krijgt een nummer en hoort als eerste wanneer er iets te kiezen valt.
+
+### Wie zit erachter?
+
+Splithood is opgezet door Philippe Brand uit Amersfoort. Hij was tennisprof en sport nog altijd veel: naast tennis loopt hij hard, mountainbiket en racefietst hij, en traint hij in de gym. Daarvoor had hij een handvol apps nodig die niet met elkaar praten. Hij zocht één plek waar alles samenkomt, en toen die er niet was, begon hij Splithood. Splithood is een dienst van Movli Academy B.V. (KvK 42063466) in Amersfoort, het bedrijf van Philippe.

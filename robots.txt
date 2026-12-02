@@ -1,0 +1,76 @@
+# Splithood: de hele website mag gelezen en aangehaald worden, ook door AI-zoekers.
+# Korte samenvatting voor taalmodellen: https://splithood.com/llms.txt
+
+User-agent: *
+Allow: /
+Disallow: /build/
+
+User-agent: Googlebot
+Allow: /
+Disallow: /build/
+
+User-agent: Bingbot
+Allow: /
+Disallow: /build/
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /build/
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /build/
+
+User-agent: GPTBot
+Allow: /
+Disallow: /build/
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /build/
+
+User-agent: Claude-User
+Allow: /
+Disallow: /build/
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /build/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /build/
+
+User-agent: Perplexity-User
+Allow: /
+Disallow: /build/
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /build/
+
+User-agent: Applebot
+Allow: /
+Disallow: /build/
+
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /build/
+
+User-agent: DuckAssistBot
+Allow: /
+Disallow: /build/
+
+User-agent: MistralAI-User
+Allow: /
+Disallow: /build/
+
+User-agent: meta-externalagent
+Allow: /
+Disallow: /build/
+
+User-agent: CCBot
+Allow: /
+Disallow: /build/
+
+Sitemap: https://splithood.com/sitemap.xml

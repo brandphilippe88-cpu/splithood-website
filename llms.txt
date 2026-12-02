@@ -1,0 +1,45 @@
+# Splithood
+
+> Splithood is a multi-sport app: one app for all your sports. Running, cycling, tennis, padel, strength training, swimming and dozens of other sports (85 in total) go into one training log, with training plans, routes, segments, clubs and a coach. Members can become co-owners of the app.
+
+Splithood is built in Amersfoort, the Netherlands, by Philippe Brand, a former tennis professional, and is a service of Movli Academy B.V. This file is generated from the website content; the website is available in Dutch (default), English (/en/) and German (/de/).
+
+## Key facts
+
+- Category: multi-sport training and activity tracking app (Dutch: multisport-app, sportapp; German: Multisport-App).
+- Sports: 85 sports in eleven groups, with or without GPS. Endurance sports (running, road cycling, mountain biking, swimming, rowing, skating, hiking) and equally tennis, padel, football, strength training, HYROX, yoga, boxing, skiing and kitesurfing.
+- What makes it different: it works with your whole week instead of a single sport. A route that knows your workout; Always the right distance; A plan that knows your other sports; A plan alongside your sport; The pitch is your segment; Strength really counts.
+- Devices and data: Yes. The phone app picks up your workouts, heart rate and sleep through Apple Health and Health Connect, you can link Whoop directly, and you can upload files from any brand. A direct link with Garmin will follow.
+- Import: You do not start from zero. Upload the files from your Garmin, Wahoo, COROS, Polar, Suunto or other sports watch, or the zip file of your Garmin or Strava export.
+- Price: Yes, the basics are free: recording and importing workouts, your log, the analysis of every session, trends, training together, segments and leaderboards. For a training plan, having a route built and questions to the coach you become a member. During the test phase you can try membership for free. The intended price is 12 euros per year, so 1 euro per month, and less for co-owners. That is what the app costs per member, plus about 1 euro for the reserve. There are no investors demanding a return. We publish the cost per member, so you can check the price yourself, and we set the price again every year.
+- Ownership: A large part of Splithood is set aside for its members. It becomes available in steps, so people who join later can still become owners. The exact split and the terms will be announced before the first round starts. One vote per member. This is not an offer of securities.
+- Data: You choose which activities you share in the feed and whether to take part in leaderboards and the heatmap. Data is stored on servers in the EU and is not sold.
+- Availability: The iPhone app is available now as a test version through TestFlight, and the Android app is being tested. After that the app comes to the App Store and Google Play. Reserve your spot and you will be the first to hear. The app is currently in Dutch.
+- Evidence: training advice such as the gym session follows meta-analyses, with every source listed on the website.
+- Contact: hallo@splithood.com
+
+## Pages
+
+- [Splithood: the multi-sport app for all your sports in one place](https://splithood.com/en/): Splithood is the multi-sport app for running, cycling, tennis, padel, strength, swimming and more: 85 sports in one training log, with training plans, routes and a coach. Members can become co-owners.
+- [Features of the multi-sport app Splithood: log, plans, routes and coach](https://splithood.com/en/features/): Everything Splithood does: workouts from your watch or Apple Health, charts for every workout, the Splitscore, a plan alongside your sport, routes built for your session, segments, clubs and a coach.
+- [Coach and training plans for every sport | Splithood](https://splithood.com/en/coach/): Try the Splithood coach without an account: build a training plan for your goal and ask about build-up, recovery, races or gear.
+- [A sports app owned by its members | Splithood](https://splithood.com/en/ownership/): At Splithood members can become co-owners through share certificates, with one vote per member and open numbers. This is how ownership is set up.
+- [Sport in your city: heatmap, leaderboards and clubs | Splithood](https://splithood.com/en/city/): Every city opens at a fixed number of members. Then the heatmap and the leaderboards become available. This is how you get your city open.
+- [Frequently asked questions about Splithood, the multi-sport app](https://splithood.com/en/questions/): What is Splithood, which sports does it support, what does it cost, does it work with my watch and can I bring my Strava history? The answers in one place.
+- [Reserve your spot | Splithood, the multi-sport app](https://splithood.com/en/reserve/): Claim your number for Splithood, the multi-sport app, free and without obligation. You will be the first to hear when the app opens in your city.
+- [Sources: the meta-analyses behind the gym session | Splithood](https://splithood.com/en/sources/): The gym session in Splithood follows meta-analyses on strength training. Every source is listed, with what the research found and how the app uses it.
+
+## Dutch pages
+
+- [Splithood: de multisport-app voor al je sporten in één app](https://splithood.com/): Splithood is de multisport-app voor hardlopen, fietsen, tennis, padel, kracht, zwemmen en meer: 85 sporten in één logboek, met trainingsschema, routes en coach. Leden kunnen mede-eigenaar worden.
+- [Functies van de multisport-app Splithood: logboek, schema, routes en coach](https://splithood.com/functies/): Alles wat Splithood kan: trainingen van je horloge of Apple Health, grafieken per training, de Splitscore, een schema naast je sport, routes op je training, segmenten, clubs en een coach.
+- [Coach en trainingsschema voor elke sport | Splithood](https://splithood.com/coach/): Probeer de coach van Splithood zonder account: bouw een trainingsschema naar je doel en stel je vraag over opbouw, herstel, wedstrijden of materiaal.
+- [Een sportapp van de leden: mede-eigenaar worden | Splithood](https://splithood.com/eigendom/): Bij Splithood kunnen leden mede-eigenaar worden via certificaten van aandelen, met één stem per lid en open cijfers. Zo is het eigendom geregeld.
+- [Sporten in jouw stad: heatmap, ranglijsten en clubs | Splithood](https://splithood.com/stad/): Elke stad gaat open bij een vast aantal leden. Dan komen de heatmap en de ranglijsten beschikbaar. Zo krijg je jouw stad open.
+- [Veelgestelde vragen over Splithood, de multisport-app](https://splithood.com/vragen/): Wat is Splithood, voor welke sporten is het, wat kost het, werkt het met mijn horloge en kan ik mijn Strava-historie meenemen? De antwoorden op een rij.
+
+## Optional
+
+- [All features and all questions in full](https://splithood.com/llms-full.txt): 44 features that work in the test version, each with a description.
+- [Privacy](https://splithood.com/privacy.html): how the test version handles data (Dutch).
+- [Terms of use](https://splithood.com/voorwaarden.html): Dutch and English.

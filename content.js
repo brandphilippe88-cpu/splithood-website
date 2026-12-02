@@ -75,7 +75,7 @@ window.SP_CONTENT = {
    "alt": "Twee schermen uit de app met voorbeelddata: de analyse van een fietsrit met grafieken en wat er opvalt aan de training"
   },
   "home": {
-   "eyebrow": "Voor iedereen die sport",
+   "eyebrow": "De multisport-app",
    "h1": "De sportapp die van de sporters is.",
    "lead": "Hardlopen, fietsen, tennis, de gym: nu houd je dat bij in losse apps. Splithood brengt alles samen in één app, en daarin ben je geen klant maar mede-eigenaar.",
    "sports": {
@@ -931,6 +931,22 @@ window.SP_CONTENT = {
    "lead": "Staat je vraag er niet bij? Mail naar hallo@splithood.com.",
    "items": [
     [
+     "Wat is Splithood?",
+     "Splithood is een multisport-app: één app voor al je sporten. Hardlopen, fietsen, tennis, padel, krachttraining, zwemmen en nog tientallen andere sporten komen in één logboek, met of zonder gps. Je krijgt de analyse van elke training, een trainingsschema dat rekening houdt met je andere sporten, routes, segmenten, clubs en een coach. Leden kunnen mede-eigenaar van de app worden."
+    ],
+    [
+     "Voor welke sporten is Splithood?",
+     "Voor elke sport die je horloge of telefoon vastlegt: 85 sporten in elf groepen. Duursporten zoals hardlopen, wielrennen, mountainbiken, zwemmen, roeien, schaatsen en wandelen, en net zo goed tennis, padel, voetbal, krachttraining, HYROX, yoga, boksen, skiën en kitesurfen. Trainingen zonder gps tellen mee in je week en in je Splitscore."
+    ],
+    [
+     "Wat is het verschil met andere sportapps zoals Strava, Komoot of Garmin Connect?",
+     "Splithood rekent met je hele week in plaats van met één sport. Elke sport telt mee, kracht krijgt een eigen score, en je schema en je routes houden rekening met je andere trainingen en je wedstrijden. Je historie uit Strava of Garmin neem je mee met je eigen export. En Splithood is bedoeld om van de leden te zijn: leden kunnen mede-eigenaar worden en stemmen over wat er gebouwd wordt."
+    ],
+    [
+     "Kan ik Splithood al downloaden?",
+     "De iPhone-app is nu als testversie beschikbaar via TestFlight en de Android-app wordt getest. Daarna komt de app in de App Store en op Google Play. Reserveer je plek, dan hoor je het als eerste."
+    ],
+    [
      "Is Splithood gratis?",
      "Ja, de basis is gratis: trainingen opnemen en importeren, je logboek, de analyse van elke training, trends, samen sporten, segmenten en ranglijsten. Voor een trainingsschema, een route laten bouwen en vragen aan de coach word je lid. Tijdens de testfase kun je het lidmaatschap gratis proberen."
     ],
@@ -1022,6 +1038,40 @@ window.SP_CONTENT = {
    ],
    "disc": "Deze website is geen aanbod van effecten en geen beleggingsadvies. Beleggen in een jong bedrijf brengt het risico mee dat je je inleg verliest.",
    "terms": "Gebruiksvoorwaarden"
+  },
+  "seo": {
+   "start": [
+    "Splithood: de multisport-app voor al je sporten in één app",
+    "Splithood is de multisport-app voor hardlopen, fietsen, tennis, padel, kracht, zwemmen en meer: 85 sporten in één logboek, met trainingsschema, routes en coach. Leden kunnen mede-eigenaar worden."
+   ],
+   "functies": [
+    "Functies van de multisport-app Splithood: logboek, schema, routes en coach",
+    "Alles wat Splithood kan: trainingen van je horloge of Apple Health, grafieken per training, de Splitscore, een schema naast je sport, routes op je training, segmenten, clubs en een coach."
+   ],
+   "coach": [
+    "Coach en trainingsschema voor elke sport | Splithood",
+    "Probeer de coach van Splithood zonder account: bouw een trainingsschema naar je doel en stel je vraag over opbouw, herstel, wedstrijden of materiaal."
+   ],
+   "eigendom": [
+    "Een sportapp van de leden: mede-eigenaar worden | Splithood",
+    "Bij Splithood kunnen leden mede-eigenaar worden via certificaten van aandelen, met één stem per lid en open cijfers. Zo is het eigendom geregeld."
+   ],
+   "stad": [
+    "Sporten in jouw stad: heatmap, ranglijsten en clubs | Splithood",
+    "Elke stad gaat open bij een vast aantal leden. Dan komen de heatmap en de ranglijsten beschikbaar. Zo krijg je jouw stad open."
+   ],
+   "vragen": [
+    "Veelgestelde vragen over Splithood, de multisport-app",
+    "Wat is Splithood, voor welke sporten is het, wat kost het, werkt het met mijn horloge en kan ik mijn Strava-historie meenemen? De antwoorden op een rij."
+   ],
+   "reserveer": [
+    "Reserveer je plek | Splithood, de multisport-app",
+    "Claim gratis en vrijblijvend je nummer voor Splithood, de multisport-app. Je hoort als eerste wanneer de app in jouw stad opengaat."
+   ],
+   "bronnen": [
+    "Bronnen: de meta-analyses achter de gymsessie | Splithood",
+    "De gymsessie in Splithood volgt meta-analyses over krachttraining. Elke bron staat erbij, met wat het onderzoek vond en hoe de app het gebruikt."
+   ]
   }
  },
  "en": {
@@ -1099,7 +1149,7 @@ window.SP_CONTENT = {
    "alt": "Two screens from the app with sample data: the analysis of a ride with charts and what stands out in the session"
   },
   "home": {
-   "eyebrow": "For everyone who plays sport",
+   "eyebrow": "The multi-sport app",
    "h1": "The sports app owned by its athletes.",
    "lead": "Running, cycling, tennis, the gym: right now you track it in separate apps. Splithood brings it all together in one app, and in it you are a co-owner, not a customer.",
    "sports": {
@@ -1955,6 +2005,22 @@ window.SP_CONTENT = {
    "lead": "Is your question missing? Email hallo@splithood.com.",
    "items": [
     [
+     "What is Splithood?",
+     "Splithood is a multi-sport app: one app for all your sports. Running, cycling, tennis, padel, strength training, swimming and dozens of other sports go into one training log, with or without GPS. You get an analysis of every workout, a training plan that takes your other sports into account, routes, segments, clubs and a coach. Members can become co-owners of the app."
+    ],
+    [
+     "Which sports does Splithood support?",
+     "Every sport your watch or phone records: 85 sports in eleven groups. Endurance sports such as running, road cycling, mountain biking, swimming, rowing, skating and hiking, and just as much tennis, padel, football, strength training, HYROX, yoga, boxing, skiing and kitesurfing. Workouts without GPS count towards your week and your Splitscore."
+    ],
+    [
+     "How is Splithood different from other sports apps such as Strava, Komoot or Garmin Connect?",
+     "Splithood works with your whole week instead of a single sport. Every sport counts, strength gets its own score, and your plan and your routes take your other training and your matches into account. You bring your history from Strava or Garmin with your own export. And Splithood is meant to belong to its members: members can become co-owners and vote on what gets built."
+    ],
+    [
+     "Can I download Splithood yet?",
+     "The iPhone app is available now as a test version through TestFlight, and the Android app is being tested. After that the app comes to the App Store and Google Play. Reserve your spot and you will be the first to hear. The app is currently in Dutch."
+    ],
+    [
      "Is Splithood free?",
      "Yes, the basics are free: recording and importing workouts, your log, the analysis of every session, trends, training together, segments and leaderboards. For a training plan, having a route built and questions to the coach you become a member. During the test phase you can try membership for free."
     ],
@@ -2046,6 +2112,40 @@ window.SP_CONTENT = {
    ],
    "disc": "This website is not an offer of securities and not investment advice. Investing in a young company carries the risk of losing what you put in.",
    "terms": "Terms of use"
+  },
+  "seo": {
+   "start": [
+    "Splithood: the multi-sport app for all your sports in one place",
+    "Splithood is the multi-sport app for running, cycling, tennis, padel, strength, swimming and more: 85 sports in one training log, with training plans, routes and a coach. Members can become co-owners."
+   ],
+   "functies": [
+    "Features of the multi-sport app Splithood: log, plans, routes and coach",
+    "Everything Splithood does: workouts from your watch or Apple Health, charts for every workout, the Splitscore, a plan alongside your sport, routes built for your session, segments, clubs and a coach."
+   ],
+   "coach": [
+    "Coach and training plans for every sport | Splithood",
+    "Try the Splithood coach without an account: build a training plan for your goal and ask about build-up, recovery, races or gear."
+   ],
+   "eigendom": [
+    "A sports app owned by its members | Splithood",
+    "At Splithood members can become co-owners through share certificates, with one vote per member and open numbers. This is how ownership is set up."
+   ],
+   "stad": [
+    "Sport in your city: heatmap, leaderboards and clubs | Splithood",
+    "Every city opens at a fixed number of members. Then the heatmap and the leaderboards become available. This is how you get your city open."
+   ],
+   "vragen": [
+    "Frequently asked questions about Splithood, the multi-sport app",
+    "What is Splithood, which sports does it support, what does it cost, does it work with my watch and can I bring my Strava history? The answers in one place."
+   ],
+   "reserveer": [
+    "Reserve your spot | Splithood, the multi-sport app",
+    "Claim your number for Splithood, the multi-sport app, free and without obligation. You will be the first to hear when the app opens in your city."
+   ],
+   "bronnen": [
+    "Sources: the meta-analyses behind the gym session | Splithood",
+    "The gym session in Splithood follows meta-analyses on strength training. Every source is listed, with what the research found and how the app uses it."
+   ]
   }
  },
  "de": {
@@ -2123,7 +2223,7 @@ window.SP_CONTENT = {
    "alt": "Zwei Bildschirme der App mit Beispieldaten: die Analyse einer Radtour mit Grafiken und was am Training auffällt"
   },
   "home": {
-   "eyebrow": "Für alle, die Sport treiben",
+   "eyebrow": "Die Multisport-App",
    "h1": "Die Sport-App, die den Sportlern gehört.",
    "lead": "Laufen, Radfahren, Tennis, Gym: bisher hältst du das in getrennten Apps fest. Splithood bringt alles in einer App zusammen, und dort bist du nicht Kunde, sondern Miteigentümer.",
    "sports": {
@@ -2979,6 +3079,22 @@ window.SP_CONTENT = {
    "lead": "Deine Frage ist nicht dabei? Schreib an hallo@splithood.com.",
    "items": [
     [
+     "Was ist Splithood?",
+     "Splithood ist eine Multisport-App: eine App für alle deine Sportarten. Laufen, Radfahren, Tennis, Padel, Krafttraining, Schwimmen und Dutzende weitere Sportarten landen in einem Trainingslog, mit oder ohne GPS. Du bekommst die Analyse jeder Einheit, einen Trainingsplan, der deine anderen Sportarten berücksichtigt, Routen, Segmente, Clubs und einen Coach. Mitglieder können Miteigentümer der App werden."
+    ],
+    [
+     "Für welche Sportarten ist Splithood?",
+     "Für jede Sportart, die deine Uhr oder dein Handy aufzeichnet: 85 Sportarten in elf Gruppen. Ausdauersport wie Laufen, Rennrad, Mountainbike, Schwimmen, Rudern, Eislaufen und Wandern, und genauso Tennis, Padel, Fußball, Krafttraining, HYROX, Yoga, Boxen, Skifahren und Kitesurfen. Einheiten ohne GPS zählen für deine Woche und deinen Splitscore."
+    ],
+    [
+     "Was ist der Unterschied zu anderen Sport-Apps wie Strava, Komoot oder Garmin Connect?",
+     "Splithood rechnet mit deiner ganzen Woche statt mit einer einzelnen Sportart. Jede Sportart zählt, Kraft bekommt eine eigene Wertung, und dein Plan und deine Routen berücksichtigen deine anderen Einheiten und deine Wettkämpfe. Deine Historie aus Strava oder Garmin bringst du mit deinem eigenen Export mit. Und Splithood soll den Mitgliedern gehören: Mitglieder können Miteigentümer werden und stimmen darüber ab, was gebaut wird."
+    ],
+    [
+     "Kann ich Splithood schon herunterladen?",
+     "Die iPhone-App gibt es jetzt als Testversion über TestFlight, die Android-App wird getestet. Danach kommt die App in den App Store und zu Google Play. Reserviere deinen Platz, dann erfährst du es als Erstes. Die App ist derzeit auf Niederländisch."
+    ],
+    [
      "Ist Splithood kostenlos?",
      "Ja, die Basis ist kostenlos: Trainings aufzeichnen und importieren, dein Logbuch, die Analyse jedes Trainings, Trends, gemeinsam Sport treiben, Segmente und Ranglisten. Für einen Trainingsplan, das Erstellen einer Route und Fragen an den Coach wirst du Mitglied. In der Testphase kannst du die Mitgliedschaft kostenlos ausprobieren."
     ],
@@ -3070,6 +3186,40 @@ window.SP_CONTENT = {
    ],
    "disc": "Diese Website ist kein Angebot von Wertpapieren und keine Anlageberatung. Eine Investition in ein junges Unternehmen birgt das Risiko, den Einsatz zu verlieren.",
    "terms": "Nutzungsbedingungen"
+  },
+  "seo": {
+   "start": [
+    "Splithood: die Multisport-App für alle deine Sportarten in einer App",
+    "Splithood ist die Multisport-App für Laufen, Radfahren, Tennis, Padel, Kraft, Schwimmen und mehr: 85 Sportarten in einem Trainingslog, mit Trainingsplan, Routen und Coach. Mitglieder können Miteigentümer werden."
+   ],
+   "functies": [
+    "Funktionen der Multisport-App Splithood: Log, Plan, Routen und Coach",
+    "Alles, was Splithood kann: Einheiten von deiner Uhr oder Apple Health, Diagramme zu jeder Einheit, der Splitscore, ein Plan neben deinem Sport, Routen passend zum Training, Segmente, Clubs und ein Coach."
+   ],
+   "coach": [
+    "Coach und Trainingsplan für jede Sportart | Splithood",
+    "Teste den Coach von Splithood ohne Konto: Erstelle einen Trainingsplan für dein Ziel und stelle deine Frage zu Aufbau, Erholung, Wettkämpfen oder Material."
+   ],
+   "eigendom": [
+    "Eine Sport-App, die den Mitgliedern gehört | Splithood",
+    "Bei Splithood können Mitglieder über Anteilszertifikate Miteigentümer werden, mit einer Stimme pro Mitglied und offenen Zahlen. So ist das Eigentum geregelt."
+   ],
+   "stad": [
+    "Sport in deiner Stadt: Heatmap, Ranglisten und Clubs | Splithood",
+    "Jede Stadt öffnet bei einer festen Zahl von Mitgliedern. Dann werden die Heatmap und die Ranglisten verfügbar. So öffnest du deine Stadt."
+   ],
+   "vragen": [
+    "Häufige Fragen zu Splithood, der Multisport-App",
+    "Was ist Splithood, für welche Sportarten ist es, was kostet es, funktioniert es mit meiner Uhr und kann ich meine Strava-Historie mitnehmen? Die Antworten auf einen Blick."
+   ],
+   "reserveer": [
+    "Reserviere deinen Platz | Splithood, die Multisport-App",
+    "Sichere dir kostenlos und unverbindlich deine Nummer für Splithood, die Multisport-App. Du erfährst als Erstes, wann die App in deiner Stadt öffnet."
+   ],
+   "bronnen": [
+    "Quellen: die Metaanalysen hinter der Gym-Einheit | Splithood",
+    "Die Gym-Einheit in Splithood folgt Metaanalysen zum Krafttraining. Jede Quelle ist aufgeführt, mit dem Ergebnis der Forschung und wie die App es nutzt."
+   ]
   }
  }
 };
