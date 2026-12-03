@@ -1013,7 +1013,9 @@ window.SP_CONTENT = {
     ],
     "ok": "Splithood mag mij mailen over de app en over mede-eigenaarschap. Ik kan me altijd uitschrijven.",
     "btn": "Reserveer mijn nummer",
-    "note": "Inschrijven is vrijblijvend en is geen aankoop of aanbod van effecten."
+    "note": "Inschrijven is vrijblijvend en is geen aankoop of aanbod van effecten.",
+    "out": "Uitschrijven of je inschrijving laten verwijderen? Mail naar",
+    "priv": "Wat we met je gegevens doen"
    },
    "m": {
     "need": "Vul je voornaam en woonplaats in.",
@@ -2083,7 +2085,9 @@ window.SP_CONTENT = {
     ],
     "ok": "Splithood may email me about the app and about co-ownership. I can unsubscribe at any time.",
     "btn": "Reserve my number",
-    "note": "Signing up is non-binding and is not a purchase or an offer of securities."
+    "note": "Signing up is non-binding and is not a purchase or an offer of securities.",
+    "out": "Want to unsubscribe or have your sign-up deleted? Email",
+    "priv": "What we do with your data"
    },
    "m": {
     "need": "Enter your first name and home town.",
@@ -3153,7 +3157,9 @@ window.SP_CONTENT = {
     ],
     "ok": "Splithood darf mir E-Mails zur App und zum Miteigentum schicken. Ich kann mich jederzeit abmelden.",
     "btn": "Meine Nummer reservieren",
-    "note": "Eine Eintragung ist unverbindlich und ist kein Kauf und kein Angebot von Wertpapieren."
+    "note": "Eine Eintragung ist unverbindlich und ist kein Kauf und kein Angebot von Wertpapieren.",
+    "out": "Abmelden oder die Eintragung löschen lassen? Schreib an",
+    "priv": "Was wir mit deinen Daten tun"
    },
    "m": {
     "need": "Gib deinen Vornamen und Wohnort ein.",
